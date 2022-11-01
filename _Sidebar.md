@@ -7,11 +7,11 @@
 
 ## Ideas & Concept
 
-- [Ideas](link)
+- [Ideas](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Ideas)
 - [Concept](link)
 - [Concept Visualizations](link)
 
 ## Guest Lectures
 
 - [Cas Obdamn](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Cas-Obdamn)
-- [Wimer Hazenberg]()
+- [Wimer Hazenberg](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Wimer-Hazenberg)
