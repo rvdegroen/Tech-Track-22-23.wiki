@@ -1,15 +1,15 @@
 ## Research
 
-- [Dataset Research](link)
-- [Visualization Research](link)
-- [Vite](link)
-- [D3](link)
+- [Dataset Research](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Dataset-Research)
+- [Visualization Research](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Visualization-Research)
+- [Vite](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Vite)
+- [D3](https://github.com/rvdegroen/Tech-Track-22-23/wiki/D3)
 
 ## Ideas & Concept
 
 - [Ideas](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Ideas)
-- [Concept](link)
-- [Concept Visualizations](link)
+- [Concept](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept)
+- [Concept Visualizations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations)
 
 ## Guest Lectures
 
