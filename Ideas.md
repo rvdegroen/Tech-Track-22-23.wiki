@@ -1,11 +1,8 @@
 # Table of Contents
 
-- [Brainstorm](#Brainstorm)
-- [Ideas](#Ideas)
-- [Concept](#Concept)
+- [My Ideas](#My-Ideas)
+- [Most Interesting Ideas](#Most-Interesting-Ideas)
 
-# Brainstorm
+# My Ideas
 
-# Ideas
-
-# Concept
+# Most Interesting Ideas
