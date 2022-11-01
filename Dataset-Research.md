@@ -17,3 +17,11 @@ First I want to make a list of topics I find interesting, because I would love t
 
 3. Anime Series
    While looking for an "Asian Drama Series" dataset, I saw this anime dataset and thought I could always use this as an option, even though I don't watch anime (anymore): https://www.kaggle.com/datasets/harits/anime-database-2022.
+
+- releventa datasets, something online? gemeente amsterda, github hosts plethora of datasets, create ur own
+- note my findings
+- what are beautfiul datastets?
+- did some interaction seprise me?
+- how did it affect me?
+- what did i learn from it?
+- Anything i wish to incorporate myself from the dataset
