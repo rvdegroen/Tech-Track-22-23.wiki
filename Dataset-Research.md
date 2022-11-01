@@ -18,6 +18,9 @@ First I want to make a list of topics I find interesting, because I would love t
 3. Anime Series
    While looking for an "Asian Drama Series" dataset, I saw this anime dataset and thought I could always use this as an option, even though I don't watch anime (anymore): https://www.kaggle.com/datasets/harits/anime-database-2022.
 
+4. Any Github Repository I'm interested in
+   Github repositories are also datasets I can work with. The real question is how?
+
 - releventa datasets, something online? gemeente amsterda, github hosts plethora of datasets, create ur own
 - note my findings
 - what are beautfiul datastets?
