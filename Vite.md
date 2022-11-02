@@ -4,6 +4,7 @@
 - [What is Vite used for?](#What-is-Vite-used-for?)
 - [Why use Vite?](#Why-use-Vite?)
 - [How do you use Vite?](#How-do-you-use-Vite?)
+- [Sources](#Sources)
 
 # What is Vite?
 
@@ -18,5 +19,7 @@ Vite is a Javascript building tool that serves your code locally during developm
 It is different from other bundlers because it bundles dependencies 10-100 times faster than any other Javascript-based bundlers, like Parcel, Webpack or Rollup. Vite uses esbuild and is written in Go.
 
 # How do you use Vite?
+
+# Sources
 
 Sources: https://vitejs.dev/guide/why.html, https://www.youtube.com/watch?v=KCrXgy8qtjM
