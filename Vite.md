@@ -8,7 +8,7 @@
 
 # What is Vite?
 
-Vite was created in 2021 by Evan You as a way to simplify and speed up the building process of your application.
+Vite was created in 2021 by Evan You as a building tool for modern development projects to simplify and speed up the building process of an application.
 
 # What is Vite used for?
 
