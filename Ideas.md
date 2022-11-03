@@ -61,7 +61,7 @@ My idea was:
 
 1. An application to show what moon phase it was on a chosen or current (if no date has been chosen) date.
 
-Unfortunately I had to let go of this idea, because I couldn't find a free dataset that included all the information I wanted, including the moonphases (I could calculate it apparently said someone on stackoverflow, but I really don't feel like doing that when I can just choose something else).
+Unfortunately I had to let go of this idea, because I couldn't find a free dataset that included all the information I wanted, including the moonphases (I could calculate it apparently said someone on sta, but I really don't feel like doing that when I can just choose something else).
 
 sources: https://freesvg.org/full-moon
 
@@ -69,6 +69,8 @@ sources: https://freesvg.org/full-moon
 
 I saw [this website](https://critterpedia-plus.mutoo.im/#/discovery/insects) that was used to show what I could do with the API I had found for ACNH and I thought it was just sooooo cool! I really wanted to make something like this too and basically thought of one of my FFXIV ideas, but then for clothing and furniture in Animal Crossing New Horizon. My idea is as following:
 
-1. Create a platform in which you can see and filter on which date and time (if relevant) to be able to buy certain clothing or furniture.
+1. Create a platform in which you can choose pieces of in-game clothing and furniture and see on which dates (and if relevant, time,) and where you can buy these pieces of clothing & furniture.
 
 # Chosen Idea
+
+My final idea that I'm choosing is the one idea for Animal Crossing New Horizon: the idea to make a platform in which in which you can choose pieces of in-game clothing and furniture and see on which dates (and if relevant, time,) and where you can buy these pieces of clothing & furniture.
