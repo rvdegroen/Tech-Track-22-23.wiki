@@ -15,3 +15,7 @@ First I had to look for a dataset, which you can read on the "Dataset Research" 
 6. An application to find out about price items on the marketboard (like https://universalis.app/)
 
 # Most Interesting Ideas
+
+moon-phase-idea.png
+
+images/moon-phase-idea.png
