@@ -33,10 +33,12 @@ First I want to make a list of topics I find interesting, because I would love t
 6. Most Popular Programming Languages
    I could make an application that when you're looking for a certain tool, that it shows you which programming language is popular. The dataset I found that's relevant is: https://www.kaggle.com/datasets/deepakdhanoliya12/most-common-programming-languages-used-worldwide. I found another API I could use for this, which is https://libraries.io/data.
 
-7. Height of buildings
+7. Height of Buildings
    Shown as some 3D model for how high the buildings in an area is. The dataset I found is https://rlist.io/dataset/rachellong/87273034/tallest-buil.
 
    The user would be able to filter on country or continent. Another idea is a slider for what year a building was built and show it on the globe or map when it's build or not, depending on what year the user tries to filter. My inspiration is http://manpopex.us/. If it's possible I would also like to add a map on the continents, but I'm not sure if that's something I really would like to do at the moment.
+
+8. Moon Data
 
    #
 
