@@ -75,4 +75,4 @@ I saw [this website](https://critterpedia-plus.mutoo.im/#/discovery/insects) tha
 
 My final idea that I'm choosing is the one idea for Animal Crossing New Horizon: the idea to make a platform in which in which you can choose pieces of in-game clothing and furniture and see on which dates (and if relevant, time,) and where you can buy these pieces of clothing & furniture.
 
-I really like the Animal Crossing series, so I'm super excited to start my project with this.
+I really like Animal Crossing, so I'm super excited to start my project with this.
