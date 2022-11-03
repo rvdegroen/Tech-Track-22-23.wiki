@@ -19,3 +19,5 @@ First I had to look for a dataset, which you can read on the "Dataset Research" 
 moon-phase-idea.png
 
 images/moon-phase-idea.png
+
+[[/images/moon-phase-idea.png]]
