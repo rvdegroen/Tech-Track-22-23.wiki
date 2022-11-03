@@ -36,14 +36,22 @@ First I want to make a list of topics I find interesting, because I would love t
 9. Animal Crossing New Horizon
    I just looked at the [Github repository for public API's](https://github.com/public-apis/public-apis) and found one for Animal Crossing New Horizon that peaked my interests: https://github.com/alexislours/ACNHAPI.
 
-# Concerns
+# Concerns and Points of Interests
+
+Here you can read about my concerns and points of interests during my search for datasets.
+
+## Kaggle
+
+I realized I found a lot of datasets from kaggle. It wasn't that difficult to find relevant datasets on that website, which was actually pretty nice. I also liked that some people had written example code on the website for certain datasets.
+
+## Free, but Not Free
+
+I had this issue specifically when I was looking for datasets about moon phases. I found some datasets that said they were "free to use" but when looking for an API Key, I found out that you usually need to create an account that either has no free account option or is free but still asks me for my card information. This was really frustrating in particulair.
+
+## Not Knowing What To Do with a Dataset
+
+When I looked at all the datasets from FFXIV, I Just had no ideas of what I could ACTUALLY make with the dataset I had found. I had all these [cool ideas](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Ideas), but I had no data that was relevant for any of my "cool ideas".
 
 # Reflection
 
-- releventa datasets, something online? gemeente amsterda, github hosts plethora of datasets, create ur own
-- note my findings
-- what are beautfiul datastets?
-- did some interaction seprise me?
-- how did it affect me?
-- what did i learn from it?
-- Anything i wish to incorporate myself from the dataset
+I learned something with this experience for sure. I realized that looking for datasets is actually quite an inspiration for me. It also makes it sometimes a bit difficult for me, because I start realizing that ideas I had aren't feasible because of data I don't have.
