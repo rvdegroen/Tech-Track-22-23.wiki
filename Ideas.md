@@ -61,7 +61,7 @@ My idea was:
 
 1. An application to show what moon phase it was on a chosen or current (if no date has been chosen) date.
 
-Unfortunately I had to let go of this idea, because I couldn't find a free dataset that included all the information I wanted, including the moonphases (although I could calculate it, but I really don't feel like doing that when I can just choose something else).
+Unfortunately I had to let go of this idea, because I couldn't find a free dataset that included all the information I wanted, including the moonphases (I could calculate it apparently said someone on stackoverflow, but I really don't feel like doing that when I can just choose something else).
 
 sources: https://freesvg.org/full-moon
 
