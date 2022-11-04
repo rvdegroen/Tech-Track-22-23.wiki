@@ -249,7 +249,7 @@ They built this with google: they basically only needed a google analytics datas
 4. Buckets get pushed to GMP and Facebook ads for the user to see
 5. Marketing people can use the bucket to re-target it.
 
-[[/images/sketchnote.PNG]]
+[[/images/sketchnote.png]]
 
 - You have an ui in big query or Snowflake to make your own datasets instead of writing themselves on your own with excel for example.
 - With power business intellingce, you can build different dashboards en visualize them in different ways.
