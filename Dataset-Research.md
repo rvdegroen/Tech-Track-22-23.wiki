@@ -33,7 +33,7 @@ First I want to make a list of topics I find interesting, because I would love t
    I really liked this topic and found this amazing dataset: https://www.visualcrossing.com/resources/documentation/weather-data/weather-data-documentation/ only to realize that it costs money.
 
 9. Animal Crossing New Horizon
-   I just looked at the [Github repository for public API's](https://github.com/public-apis/public-apis) and found one for Animal Crossing New Horizon that peaked my interests: https://github.com/alexislours/ACNHAPI.
+   I just looked at the [Github repository for public API's](https://github.com/public-apis/public-apis) and found one for Animal Crossing New Horizon that peaked my interests: https://github.com/alexislours/ACNHAPI. I also found: https://api.nookipedia.com/ which also comes with a dataset for furniture AND clothing.
 
 # Concerns and Points of Interests
 
