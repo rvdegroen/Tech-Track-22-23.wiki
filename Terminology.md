@@ -1,6 +1,5 @@
 # Table of Contents
 
-- [Terminology]
 - [Modules](#modules)
 - [Frameworks](#frameworks)
 - [Libraries](#libraries)
