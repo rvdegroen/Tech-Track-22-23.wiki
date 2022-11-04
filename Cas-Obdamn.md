@@ -5,7 +5,6 @@
 - [Introduction](#introduction)
 - [DEPT Office](#dept-office)
 - [Use Case Topics](#use-case-topics)
-  - [What does Cas work on?](#what-does-cas-work-on-)
 - [Overall Roadmap](#overall-roadmap)
 - [Components of an Data Architecture](#components-of-an-data-architecture)
 - [Components of an Data Architecture - Generic Structure](#components-of-an-data-architecture---generic-structure)
