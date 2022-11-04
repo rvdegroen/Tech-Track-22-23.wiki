@@ -71,6 +71,10 @@ I saw [this website](https://critterpedia-plus.mutoo.im/#/discovery/insects) tha
 
 1. Create a platform in which you can choose pieces of in-game clothing and furniture and see on which dates (and if relevant, time,) and where you can buy these pieces of clothing & furniture.
 
+2. Create an application in which you can see on which day you can find which furniture.
+
+3. Create an application in which you can find information about villagers, their likes, dislikes, their character and everything that's all available as information within the API.
+
 # Chosen Idea
 
 My final idea that I'm choosing is the one idea for Animal Crossing New Horizon: the idea to make a platform in which in which you can choose pieces of in-game clothing and furniture and see on which dates (and if relevant, time,) and where you can buy these pieces of clothing & furniture.

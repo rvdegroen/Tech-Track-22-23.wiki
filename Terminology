@@ -1,4 +1,17 @@
-# Module
+# Table of Contents
+
+- [Terminology]
+- [Modules](#modules)
+- [Frameworks](#frameworks)
+- [Libraries](#libraries)
+- [Classes](#classes)
+- [Tools](#tools)
+
+# Introduction
+
+This is a page that explains basic terminology that we're going to use during this course. The source for all of this information is from the terminology lecture.
+
+# Modules
 
 Modules are a way to divide our codebase into seperate files.
 

@@ -1,11 +1,40 @@
 # Table of Contents
 
-- [Who is Cas Obdamn?](#Who-is-Cas-Obdamn?)
-- [](#)
+- [Who is Cas Obdamn?](#who-is-cas-obdamn-)
+- [Programming Languages](#programming-languages)
+- [Introduction](#introduction)
+- [DEPT Office](#dept-office)
+- [Use Case Topics](#use-case-topics)
+  - [What does Cas work on?](#what-does-cas-work-on-)
+- [Overall Roadmap](#overall-roadmap)
+- [Components of an Data Architecture](#components-of-an-data-architecture)
+- [Components of an Data Architecture - Generic Structure](#components-of-an-data-architecture---generic-structure)
+- [Example: Components of an Data Architecture - Generic Structure](#example--components-of-an-data-architecture---generic-structure)
+- [Extra Notes](#extra-notes)
+- [Reflection](#reflection)
 
 # Who is Cas Obdamn?
 
 Cas Obdamn is a data engineer from DEPT. Cas will explain why managing large datasets properly is important. He will also explain how the skills we'll be learning can be used in a professional enviroment. He also said he works for digital marketing.
+
+# Programming Languages
+
+Cas works with different programming languages. He mostly works with:
+
+- Python
+- SQL (data sources)
+
+Cas does less often:
+
+- Cloud provisioning
+- Build an infrastructure
+- Data activation on the website
+
+Cas uses less often:
+
+- Bash
+- Terraform
+- Javascript
 
 # Introduction
 
@@ -60,6 +89,42 @@ With every use cases are different teams involved.
 1. Within the company: Imagine being a spider, because you belong with Marketing, and you need to communicate with other departments.
 2. You usually need to wait on the costumer to get permission.
 
+# Use Case Topics
+
+The company can sell different use cases, the company can do the use case themselves or they can develop an use case. below you can read all possible use case topics. Several thems are:
+
+- Data Quality
+- Audience targeting
+- Dynamic Content
+- Operational Excellence
+
+## What does Cas work on?
+
+These are topics or use cases that Cas either sold, made or developed.
+
+1. supply and demand (what is) (what's in storage, buy smart, smart saving)
+2. conversion intent
+3. product scoring
+4. attribution (which sources are not biased to google?)
+
+# Overall Roadmap
+
+The overall roadmap displays how a sprint within the company works. How does Cas works within his company is shown below.
+
+1. Collecting data
+
+- Sales team goes to work
+- Data Discvovery - how bad is the situation for the customer
+
+2. Setting up a team
+
+- Project setup & Roadmap
+- Avengers assemble - team can change
+
+3. Project stats
+
+- Iterative sprints - amount of sprints can change
+
 # Components of an Data Architecture
 
 There are several components of an data architecture:"
@@ -69,172 +134,137 @@ There are several components of an data architecture:"
 3. Machine Learning
 4. Data Activiation
 
-Cas sometimes works with different teams
+Cas sometimes works with different teams.
 
-# Exmaple: Components of an Data Architecture
+# Components of an Data Architecture - Generic Structure
 
-## To make these components of an data architecture more insightful, Cas had created a generic architecture to put a real-time case in perspective.
+Every structure can differen, but to make the story more insightful, here you can read about the generic structure of the company (how Cas works).
 
-topics: possible use cases
+1. Customer Data | the "what"
+   Several things stay the same, you just collect the data:
 
-[LEFT OF HEREEEE]
-example of what cas has done alot : (afgelopen 2 jaar die ze hebben verkocht, gedaan, ontwikkeld)
+- sources
+- websites (online)
+- Offline
+- Crm
+- Media
 
-hij heeft veel:
+2. Business Intelligence (BI) | Extract transform load (ELT)
+   First you have to stage the database then decide what data you need and put this in a production database.
 
-1. supply and demand (voorraden, slimmer inkopen, slimmer sparen)
-2. conversion intent
-3. product scoring
-4. attribution (welke bronnen is niet gebiased naar google?)
+- Retrieve data from source (API, FTP)
 
-thema’s:
+For this, different integration tools (software) is used:
 
-data quality
+- Adverity ()
+- Fivetran
+- Google cloud free tier
+- Beam
+- Custom code
+- Apache airflow (big customers with data pipelines, transform data that's from a-b to x, in python)
 
-eaudience rageting/exclusion
+3. Machine Learning | Data warehouse & Data lake
 
-dynamic content
+- Optimised for ingesting, transforming and exporting large datasets
+- For smaller customers, only data warehous is usually used
+- For bigger customers, sometimes data warehouse, sometimes datalake and sometimes both
 
-operational excellence
+For this, different tools (software) are used:
 
-example overall roadmap:
+- Snowflake (most "mature"/up-to-date)
 
-1. sales team goes to work >
+Software that could be outdated are, but could be used:
 
-data discovery (hoe slecht is het bij de klant)>
+- Google bigquery
+- Azure synapse
+- Aws redshift
 
-1. project setup & roadmap (requirements kunnen veranderen)>
+4. Data Activiation |
 
-avengers assemble (team opstellen, kan verschillen) >
+- You snd the data with the source in a business intelligence tool (machine learning).
+- With machine learning, there are different "buckets". Low, medium and high. Let's say you need very few people for something, you could tell the machine to choose the lowest bucket.
 
-1. project stats >
+For this, different tools (software) are used:
 
-iterative sprints
+- Power Business Intelligence
+- SFMC
+- Analysis
+- APIs - Hoe maak je het bruikbar? met sql modellen gebruiken ze DBT.
+- DBT - Squel/SQL with Ninja
 
-talen die ze gebruiken;: cas is de hele dag bezig in:
+_There are different flavours for machine learning_
 
-- python
-- sql (databronnen)
-
-minder vaak:
-
-cloud provisiong, infrastructuur opzetten, data activatie op de wesbite
-
-- bash
-- terraform (templating script taal voor automatiseren van cloud services)
-- javascript
-
-tech: generic archictecture
-
-stap 1: data: de “wat”
-
-1. ding blijft hetzelfde: de bronnen (site, app, offline, crm, media) >
-2. extract transform load (ELT): staging database, dan in een productie database (dit is de kern van de data )
-
-   - retrieve data from a source (API, FTP)
-
-   software: integration tooling
-
-   - adverity, fivetran, google cloud functies: google cloud (free tier) beam (beam), custom code, apache airflow (grote klanten met data pipelines, van a naar b an transform naar x, geschreven in python)
-
-3. data warehouse / data lake
-
-   - optimised fpr ingesting tranforming and exporting large datasets
-   - kleine klanten alleen data warehouse, grote klanten soms data warehouse of data lake
-
-   software;
-
-   - snowflake (meets volwassen)
-
-   minder goed ondrhoudne:
-
-   - google bigquery
-   - azure synpase (vaak gericht op azure somthing)
-   - aws redshift
-
-4. activation application = je stuurt de data naar de bron mee, in business intellegine tool. stuur je data naar:
-
-   tools:
-
-   - ml
-   - power BI (business intelligence)
-   - other:
-     - SFMC
-     - analysis
-     - apis
-       hoe maak je het bruikbaar? met sql modellen en dat doen ze met:
-     - DBT (SEQUEL with jinja?)
-
-machine learning different flavours
-
-1. supervised (meest gebruikt, omdat sommige data bronnen heel goed gelabeled zijn)
+1. supervised (most used, because some data sources are labeled good)
 2. unsupervised
 3. reinforcement
 
-business intelligence (alles is heel belangrijkt)
+_Business Intelligence_
 
 1. marketing kpis - marketing
-2. operational kpis - gata over verkopen, wachttijden, hoe gaat in distributie centrum
-3. measurement kpi’s among others - alles wat er niet tussen valt
+2. operational kpis - is about selling, waiting times, how will it end up in the distribution centrum
+3. measurement kpi’s among others - everything that is not inbetween 1 or 2
 
-- 3 kern zaken: attributie, supply demnad
+# Example: Components of an Data Architecture - Generic Structure
 
-voorbeeld klant:
+To make these components of an data architecture more insightful, Cas had created a generic architecture to put a real-time case in perspective. He uses a possible use case as an example to show what he has worked with for the past 2 years.
 
-projecT:
+## Customer Randstad
 
-1. woring for online intellinge within randstap groeps marketing department
-2. finished and or maintinging 6 use cases all bi or ml related
-3. working with a team of 9 deptsers, 5 randstad marketing analysts
+### How Cas Worked on This Project:
 
-randstad tech stack
+- Working for online intelligence within randstad group marketing department
+- Finished and or maintaining 6 use cases all business intelligence or machine learning related
+- Working with a team of 9 DEPT-ers and 5 Randstad marketing analysts
+
+### Randstad Tech Stack
 
 - cloud: google cloud platform
-- integration tools: apache airflow, cloud functions
+- integration tools used: apache airflow, cloud functions
 - data warehouse: bigquery, google cloud storage
 - BI software: google data studio, tableau
 - data modeling: data building tool
 - ml:
 - project management
 
-bij randstad doen ze:
+### What Do They Do At Randstad?
 
-CONVERSION INTENT
+At randstad they do conversion intent.
 
-wat is conversion intent?
+_What is conversion intent?_
+For example:
 
-- je googled naar laptop en je ziet ineens laptop als andere advertenties
-- ze hebben dit van google nagebouwd: ze hebben alleen google analaytics dataset nodig
+- You google about laptops
+- Suddenly you see laptop advertisements
 
-1. uses google analytyics data to train an algorithm (fijne data, wel concreet web sessie halen, cas doet dat)
-2. supervised algorithm trains on web sessions w. conversions (data scientist)
-3. algorithm puts users in three buckets: (3 mensen nodig, met 10 sollicitaties vervuld, dus low bocket nodig) (cas met data scientisct)
-   1. low
-   2. middle
-   3. high
-4. buckets get pushed to gmp and facebook ads
-5. markeets can use the bucket to r-target
+They built this with google: they basically only needed a google analytics dataset from their customer.
 
-voorbeeld architecture voor dit porject :
+## Conversion Intent Example
 
-google analtyics > google big query >< dbt - google big query>< vertex ai supervist learning algorithm training > airflow> foogle, facebook ads
+1. Uses google analytics data to train an algorithm (it's nice data, you do have to get specific data from a web session, Cas developed this)
+2. Supervised algorithm trains on web sessions with conversions data scientists.
+3. Algorithm puts users in three buckets: (we need 3 people, with 10 requests jobs are filled, ML needs low bucket. Cas developed this with a data scientist)
+   - low
+   - middle
+   - high
+4. Buckets get pushed to GMP and Facebook ads for the user to see
+5. Marketing people can use the bucket to re-target it.
 
-DEPT:
+[[/images/sketchnote.PNG]]
 
-- front-end developers traineeship
-- intern fornt-end devs]
-- analystics engineers
-- BI consultants
+- You have an ui in big query or Snowflake to make your own datasets instead of writing themselves on your own with excel for example.
+- With power business intellingce, you can build different dashboards en visualize them in different ways.
+- ML stands for Machine Learning. It's an aglorithm that can find patterns and learn them.
+- DBT is to harmonize the data
 
----
+# Extra Notes
 
-voor duidelijkheid:n eerst roadmap, dan de architecture
+The order is:
 
-- in big query of snowflake heb je een ui waar je zelf je datasets kan maken ipv zelf je data schrijven (met excel)
-- met power bi kan je verschillende dashboards bouwen en dta op verschillende manieren kan je laten zien
-- ml staat voor machine learning, het algoritme wat dat leert en het herkennen van patronen
-- dbt is vor het harmoniseren van de data
+1. Roadmap
+2. Architecture
 
-cas mailen: cas.obdam@deptagency.com?
+# Reflection
 
-reflectie:
+I thought the presentation of Cas was very interesting. At some point I was thinking what this has to do with us because it just seemed like a lot of back-end to me, but it also made sense that that's where you get your data from.
+
+For questions regarding his presentation I can always mail him on: cas.obdam@deptagency.com
