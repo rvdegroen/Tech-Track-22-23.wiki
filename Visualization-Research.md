@@ -46,3 +46,27 @@ While looking for a dataset, I stumbled upon this Animal Crossing New Horizons A
      [[/images/travelguide6.png]]
      [[/images/travelguide7.png]]
      [[/images/travelguide8.png]]
+
+# Data Visualization Inspirations
+
+I also went to look for different inspiration that just shows data.
+
+1. https://dribbble.com/shots/19583749-Analytics-Dashboard-Design
+
+   - I really liked the easthetics of this one. I'm just not sure if I would actually use any visualisation, even though I find "top 5 products by spend" looking interesting, the visualization itself confuses me a bit.
+
+   [[/images/online1.png]]
+
+2. https://dribbble.com/shots/17459499-Progress/attachments/12592469?mode=media
+
+   - I like this visualization, because I'm thinking that I could use this for example to display how many villagers are a certain personality type, instead of just using a regular pie chart.
+
+   [[/images/online2.png]]
+
+3. https://dribbble.com/shots/16217912-Data-Visualization-Engagement
+
+   - I specifically think that for me the top right visualization is useful that says "Contribution to Event Value". I could use this kind of visualization to visualize different personality types. I could have an iqon on top of the circles that displays wether they're female or male and then on the x-axis underneath, I could state for example in which month their birthday is. I'm not sure if the last idea is possible, for example if too many villagers are born in a certain month and the space would have to be too big in one spot, it could look weird.
+
+   - I could also the visualization that says "Guest Behavior & Engagement" and first split them up in different personality types and then split them up in gender for example (or first in gender, since certain personality types only can have 1 gender). This seems like a more feasible idea than the one above.
+
+   [[/images/online3.png]]
