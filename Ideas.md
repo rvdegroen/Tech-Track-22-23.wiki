@@ -76,4 +76,4 @@ I saw [this website](https://critterpedia-plus.mutoo.im/#/discovery/insects) tha
 
 # Chosen Idea
 
-My final idea that I'm choosing is to create an application with information about all villagers in the game. I chose this idea, because I think I have all information I need from the API. I also really like Animal Crossing, so I'm super excited to start this project.
+My final idea that I'm choosing is to create an application with information about all villagers in the Animal Crossing New Horizon game. I chose this idea, because I think I have all information I need from the API. I also really like Animal Crossing, so I'm super excited to start this project.
