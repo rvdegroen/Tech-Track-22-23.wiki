@@ -70,13 +70,10 @@ sources: https://freesvg.org/full-moon
 I saw [this website](https://critterpedia-plus.mutoo.im/#/discovery/insects) that was used to show what I could do with the API I had found for ACNH and I thought it was just sooooo cool! I really wanted to make something like this too and basically thought of one of my FFXIV ideas, but then for clothing and furniture in Animal Crossing New Horizon. My idea is as following:
 
 1. Create a platform in which you can choose pieces of in-game clothing and furniture and see on which dates (and if relevant, time,) and where you can buy these pieces of clothing & furniture.
-
 2. Create an application in which you can see on which day you can find which furniture.
-
 3. Create an application in which you can find information about villagers, their likes, dislikes, their character and everything that's all available as information within the API.
+4. Create an application with information about all villagers in the game.
 
 # Chosen Idea
 
-My final idea that I'm choosing is the one idea for Animal Crossing New Horizon: the idea to make a platform in which in which you can choose pieces of in-game clothing and furniture and see on which dates (and if relevant, time,) and where you can buy these pieces of clothing & furniture.
-
-I really like Animal Crossing, so I'm super excited to start my project with this.
+My final idea that I'm choosing is to create an application with information about all villagers in the game. I chose this idea, because I think I have all information I need from the API. I also really like Animal Crossing, so I'm super excited to start this project.
