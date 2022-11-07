@@ -70,3 +70,19 @@ I also went to look for different inspiration that just shows data.
    - I could also the visualization that says "Guest Behavior & Engagement" and first split them up in different personality types and then split them up in gender for example (or first in gender, since certain personality types only can have 1 gender). This seems like a more feasible idea than the one above.
 
    [[/images/online3.png]]
+
+# My Own Visualizations
+
+I made different "sketches" in Figma. I used the inspiration from above to do this. To make my sketches, I needed to know what information I was gonna use for my [chosen idea](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Ideas), which is to create an application with information about all villagers in the Animal Crossing New Horizons game. I read the documentation of the [acnh API](https://acnhapi.com/) and used to code to fetch the information of one villager with the following line:
+
+```
+// How to fetch 1 villager
+fetch("https://acnhapi.com/v1/villagers/1/")
+  .then((response) => response.json())
+  .then((data) => console.log(data));
+
+```
+
+This logged the following:
+
+[[/images/console.png]]
