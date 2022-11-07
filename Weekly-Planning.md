@@ -15,7 +15,7 @@ Week 1 was the first week of this, Information Design Tech-Track course.
 
 ## Introduction
 
-In week 1 I had an introduction of this course and got to know which modules we will use for this course.
+During week 1 I had an introduction of this course and got to know which modules we will use for this course. TI also made this current Github repository during this class.
 
 ## In Class Exercise
 
@@ -33,10 +33,20 @@ Lastly we also learned about SVG's and how to create them. We did this, because 
 
 # Week 2
 
+In this week we started setting up our working environment, we had to think of a concept and we had a guest lecture of Cas Obdamn.
+
 ## Setting up our Enviroment
 
-In week 2 we got to set-up our working environment. We can work with Github Desktop, but I decided to stick with the terminal, because I feel more comfortable using something I already know.
+In week 2 we got to set-up our working environment. We can work with Github Desktop, but I decided to stick with the terminal, because I feel more comfortable using something I already know. I also set up my wiki during this wake and copy-pasted the "template" that was made for us into my github repository.
 
 ## Thinking of a Concept
 
+We had to think of a concept. I started to work actively on my wiki (see [dataset research](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Dataset-Research) and [visualization research](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Visualization-Research)). I also added extra notes in for example [Vite](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Vite) and [Terminology](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Terminology). I also tried to fetch data from the API I had found for the first time, which you can read about in [Visualization Research](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Visualization-Research), because I mainly used the data I had fetched for the first time, during the creation of a hi-fi for my concept.
+
 ## Guest Lecture: Cas Obdamn
+
+On wednesday we had a guest lecture from Cas Obdamn, a data engineer from DEPT. I thought his lecture was very interesting and it gave me an insight of how he worked with data and how that working environment looked like. I made notes and sketchnotes which you can read on the [Cas Obdamn](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Cas-Obdamn) page.
+
+# Week 3
+
+In this week we first got introduced to work with the D3.js library. I made notes of everything I thought was interesting on the following page: [D3](https://github.com/rvdegroen/Tech-Track-22-23/wiki/D3).
