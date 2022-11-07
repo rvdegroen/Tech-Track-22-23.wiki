@@ -17,3 +17,8 @@
 
 - [Cas Obdamn](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Cas-Obdamn)
 - [Wimer Hazenberg](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Wimer-Hazenberg)
+
+## Personal Input
+
+- [Weekly Planning](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Weekly-Planning)
+- [Final Reflection](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Final-Reflection)
