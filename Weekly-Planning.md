@@ -49,4 +49,8 @@ On wednesday we had a guest lecture from Cas Obdamn, a data engineer from DEPT. 
 
 # Week 3
 
+This was the first week we started to work with our concept and the D3 library.
+
+## D3
+
 In this week we first got introduced to work with the D3.js library. I made notes of everything I thought was interesting on the following page: [D3](https://github.com/rvdegroen/Tech-Track-22-23/wiki/D3).
