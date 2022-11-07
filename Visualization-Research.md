@@ -73,7 +73,11 @@ I also went to look for different inspiration that just shows data.
 
 # My Own Visualizations
 
-I made different "sketches" in Figma. I used the inspiration from above to do this. To make my sketches, I needed to know what information I was gonna use for my [chosen idea](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Ideas), which is to create an application with information about all villagers in the Animal Crossing New Horizons game. I read the documentation of the [acnh API](https://acnhapi.com/) and used to code to fetch the information of one villager with the following line:
+I made different "sketches" in Figma. I used the inspiration from above to do this. To make my sketches, I first needed to know what information I am going to use.
+
+## Getting To Know My Data
+
+My [chosen idea](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Ideas) is to create an application with information about all villagers in the Animal Crossing New Horizons game. I read the documentation of the [acnh API](https://acnhapi.com/) and used to code to fetch the information of one villager with the following line:
 
 ```
 // How to fetch 1 villager
@@ -83,6 +87,10 @@ fetch("https://acnhapi.com/v1/villagers/1/")
 
 ```
 
-This logged the following:
+This logged the following, which is also the information I'll be mainly working with:
 
 [[/images/console.png]]
+
+## Sketches
+
+Here you can see different "sketches" I made. I like to work in Figma, because it's easy and quick. I can work very precise which for me is usually an issue on paper (I'm quite the perfectionist to say so myself and it makes working on paper rather exhausting).
