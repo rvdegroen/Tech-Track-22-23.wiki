@@ -53,4 +53,12 @@ This was the first week we started to work with our concept and the D3 library.
 
 ## D3
 
-In this week we first got introduced to work with the D3.js library. I made notes of everything I thought was interesting on the following page: [D3](https://github.com/rvdegroen/Tech-Track-22-23/wiki/D3).
+In this week we first got introduced to work with the D3.js library. I made notes of everything I thought was interesting on the following page: [D3](https://github.com/rvdegroen/Tech-Track-22-23/wiki/D3). We also learned how `enter()`, `update()` and `exit()` works. The notes for this you can find on the [D3](https://github.com/rvdegroen/Tech-Track-22-23/wiki/D3) page.
+
+## FreeCodeCamp Exercises
+
+I did the following exercises from FreeCodeCamp: https://www.freecodecamp.org/learn/data-visualization/#json-apis-and-ajax & https://www.freecodecamp.org/learn/data-visualization/#data-visualization-with-d3. This is also to practice working with D3 and JSON API's. Anything with XML I basically skipped, because I'm not working with XML but with JSON. I also heard in class that it's quite a headache to work with XML, so I might as well put my time and energy into something I will be working with.
+
+## Guest Lecture: Wimer Hanzeberg
+
+We had a guest lecture from Wimer Hazenberg from Clarify, who explained how they've build the website for the Planbureau voor de Leefomgeving. He also talked about visit topics like accessibility and requirements for governmental websites.
