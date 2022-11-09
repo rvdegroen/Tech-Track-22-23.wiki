@@ -61,4 +61,4 @@ I did the following exercises from FreeCodeCamp: https://www.freecodecamp.org/le
 
 ## Guest Lecture: Wimer Hanzeberg
 
-We had a guest lecture from Wimer Hazenberg from Clarify, who explained how they've build the website for the Planbureau voor de Leefomgeving. He also talked about visit topics like accessibility and requirements for governmental websites.
+We had a guest lecture from Wimer Hazenberg from Clarify, who explained how they've build the website for the Planbureau voor de Leefomgeving. I he mainly mentioned the workflow within the company and the process of a datavisualization. I really liked that he gave us a project he did as an example and then showed the end result of what he created on the rijksoverheid website. What immediately caught my attention was that his company works with data visualizations, which also made it extra interesting because it gave me a bit of insight how information design looks like within a company.
