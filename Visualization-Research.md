@@ -91,6 +91,12 @@ This logged the following, which is also the information I'll be mainly working 
 
 [[/images/console.png]]
 
+## Moodboard
+
+I made a moodboard so I could work more on my sketches. I just like filling in the colors to see what it kinda should look like, because that also gives me inpspiration. To also grab a taste of the style of the ACNH game, I made this moodboard here below:
+
+[[/images/Moodboard.png]]
+
 ## Sketches
 
 Here you can see different "sketches" I made. I like to work in Figma, because it's easy and quick. I can work very precise which for me is usually an issue on paper (I'm quite the perfectionist to say so myself and it makes working on paper rather exhausting). I also made a few digital sketches.
