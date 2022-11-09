@@ -93,4 +93,4 @@ This logged the following, which is also the information I'll be mainly working 
 
 ## Sketches
 
-Here you can see different "sketches" I made. I like to work in Figma, because it's easy and quick. I can work very precise which for me is usually an issue on paper (I'm quite the perfectionist to say so myself and it makes working on paper rather exhausting).
+Here you can see different "sketches" I made. I like to work in Figma, because it's easy and quick. I can work very precise which for me is usually an issue on paper (I'm quite the perfectionist to say so myself and it makes working on paper rather exhausting). I also made a few digital sketches.
