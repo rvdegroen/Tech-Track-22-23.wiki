@@ -62,3 +62,7 @@ I did the following exercises from FreeCodeCamp: https://www.freecodecamp.org/le
 ## Guest Lecture: Wimer Hanzeberg
 
 We had a guest lecture from Wimer Hazenberg from Clarify, who explained how they've build the website for the Planbureau voor de Leefomgeving. I he mainly mentioned the workflow within the company and the process of a datavisualization. I really liked that he gave us a project he did as an example and then showed the end result of what he created on the rijksoverheid website. What immediately caught my attention was that his company works with data visualizations, which also made it extra interesting because it gave me a bit of insight how information design looks like within a company.
+
+## Tested my API
+
+I tested the API that I'm gonna be working with for the first time in codepen: https://codepen.io/rvdegroen/pen/XWYdoaX. You can read about this on the [Coding Experiments](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Coding-Experiments/) page.
