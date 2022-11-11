@@ -100,3 +100,15 @@ I made a moodboard so I could work more on my sketches. I just like filling in t
 ## Sketches
 
 Here you can see different "sketches" I made. I like to work in Figma, because it's easy and quick and sometimes I just like to draw (preferably digitally), depending on what mood I'm in.
+
+### Sketch 1 | Table Idea
+
+First I made something in Figma. My first thought was to display all villagers in a table which you can sort by personality, but this alone was not enough. I didn't really know what and how to add something to it except for maybe adding some detail page, but I also struggled with that idea and stopped there for this "sketch".
+
+[[/images/sketch1.png]]
+
+### Sketch 2 | Table Idea with Favourites and More Details
+
+My second sketch is basically a "sequel" of my first sketch, because I basically added things and made it a bit more "finished". I thought maybe I could make a favourite page and display statistics of each villager in there, but I didn't really like what I did with the colors. I made male blue/purple tint and female villagers pink/red/orange tints. Something just didn't felt right.
+
+[[/images/sketch2.png]]
