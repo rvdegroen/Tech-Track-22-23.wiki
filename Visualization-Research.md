@@ -109,6 +109,30 @@ First I made something in Figma. My first thought was to display all villagers i
 
 ### Sketch 2 | Table Idea with Favourites and More Details
 
-My second sketch is basically a "sequel" of my first sketch, because I basically added things and made it a bit more "finished". I thought maybe I could make a favourite page and display statistics of each villager in there, but I didn't really like what I did with the colors. I made male blue/purple tint and female villagers pink/red/orange tints. Something just didn't felt right.
+My second sketch is basically a "sequel" of my first sketch, because I basically added things and made it a bit more "finished". I thought maybe I could make a favourite page and display statistics of each villager in there, but I didn't really like what I did with the colors. I made male blue/purple tint and female villagers pink/red/orange tints. Something just didn't felt right. I also wasn't very happy with how I envisioned the whole thing so I just continued with sketching.
 
 [[/images/sketch2.png]]
+
+### Sketch 3 | Different Iterations for Sketch 1 and 2
+
+I wasn't happy with my first 2 sketches so I thought of how to implement a pie chart in a way that looks even the tiniest bit creative (I know it's still a regular pie chart). I also was thinking of a different way to display the villagers. Perhaps the background color of sketch 2 was too overpowering, so I tried a gradient, but I still didn't quite like the look of it. It just didn't "scream" Animcal Crossing.
+
+[[/images/sketch3.png]]
+
+### Sketch 4 |
+
+During this sketch I also made the previous moodboard, to get rid of the feeling that nothing would look enough "Animal Crossing". For this sketch I went for a different approacht. I figured this whole table thing maybe isn't working for me and so I thought of the idea of just having all villagers float around. The user can sort by gender, which will change the background color, and either click on a villager or click on the personality. The square will then rotate the chosen personality or the personality of the villager at top and light up the villagers. Also note that female and male have different personalities.
+
+For this sketch I made 2 states:
+
+1. The zero input state
+
+This is supposed to show how it would look like when the user lands on this page.
+
+[[/images/sketch4.png]]
+
+2. Input state by user
+
+This is supposed to show how it would look like when the user has female and normal selected.
+
+[[/images/sketch4b.png]]
