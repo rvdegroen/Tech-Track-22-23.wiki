@@ -119,7 +119,7 @@ I wasn't happy with my first 2 sketches so I thought of how to implement a pie c
 
 [[/images/sketch3.png]]
 
-### Sketch 4 |
+### Sketch 4 | All Villagers Compact
 
 During this sketch I also made the previous moodboard, to get rid of the feeling that nothing would look enough "Animal Crossing". For this sketch I went for a different approacht. I figured this whole table thing maybe isn't working for me and so I thought of the idea of just having all villagers float around. The user can sort by gender, which will change the background color, and either click on a villager or click on the personality. The square will then rotate the chosen personality or the personality of the villager at top and light up the villagers. Also note that female and male have different personalities.
 
