@@ -145,8 +145,42 @@ At this point I was a bit tired of Figma, because I felt like I couldn't really 
 
 ### Sketch 6 | Villagers Sorted by Color and Icons 2
 
-I liked sketch 5 and wanted to draw this sketch a bit differently, so that's where this sketch comes into place. Again the sketch starts with a sentece that tells the user on what to do, for example "click on a villager". Underneath that, the "filters" are shown. If nothing has been selected (yet), it will just say by what it will sort, so: "gender", "personality" and "species" instead of what the values are. Underneath that all villagers will show and the user can click on any of them. When the user clicks on one of them the filters on top stating "gender", "personality" and "species" will be filled in with the corresponding value of the villager object. the background or outline will show the gender by color, a border on top will show the personality and an icon will show what species the villager is. The villager that shares these same exact values will also be lit up. My idea was also to add in a calendar with the birthdays of each villager, but I'm not sure if I will do that.
+I liked sketch 5 and wanted to draw this sketch a bit differently, so that's where this sketch comes into place. To make it a bit easier to read I made a list of what I wanted to implement:
+
+1. The sketch starts with a sentece that tells the user on what to do, for example "click on a villager".
+2. Underneath the sentence, the "filters" are shown. If nothing has been selected (yet), it will just say by what it will sort, so: "gender", "personality" and "species" instead of what the values are. Underneath that all villagers will show and the user can click on any of them. When the user clicks on one of them the filters on top stating "gender", "personality" and "species" will be filled in with the corresponding value of the villager object.
+3. The background or outline of the villager picture will show the gender by color, a border on top will show the personality and an icon will show what species the villager is.
+4. The villager that shares these same exact values will also be lit up.
+5. My idea was also to add in a calendar with the birthdays of each villager, but I'm not sure if I will do that.
 
 [[/images/sketch6.png]]
 
-When you hover over a villager it will then show the name, but maybe I'll put it underneath, since it might be confusing for the user but I'm not sure about that yet. I also wanted to add a list on the side, so you can scroll each villager by name (unless I'd add the names of the villagers underneath, then it might be unnecessary). Aditionally I want to add that when you click on a villager, you will see an overlay with details about the villager and "similair villagers".
+6. When you hover over a villager it will then show the name, but maybe I'll put it underneath, since it might be confusing for the user but I'm not sure about that yet. I also wanted to add a list on the side, so you can scroll each villager by name (unless I'd add the names of the villagers underneath, then it might be unnecessary). Aditionally I want to add that when you click on a villager, you will see an overlay with details about the villager and "similair villagers".
+
+# From Sketch to Lofi
+
+During this proces I finalized my sketch and started working on my lofi. For this process I based everything on my 6th sketch. For reference my 6th sketch:
+
+[[/images/sketch6.png]]
+
+## The Shape
+
+First I thought how I wanted to visualize my villagers. I tried rectangles, I tried circles, if I tried triangles, I wouldn't even have enough space to show the head of a villager and overall none of these shapes really spoke to me.
+
+I thought about pentagons, which is a shape I really like, but when I put several pentagons together I realized that I didn't look how the pattern looked like. It would leave these weird triangle between pentagons and overall I just didn't have a feel for it. Then I realized that I was actually thinking of a hexagon, which you can easily put side by side and the sides. It also made it feel like the hexagon is connected to other hexagons, which I thought was really fun because it almost looks like the villagers are all connected - which they are since they're characters from the same game who can move onto your island.
+
+[[/images/theshape.png]]
+
+## How to Display the Names
+
+The second thing for me to think about was how I would display al the villagers, but also their names. I really liked the hexagon shape, but I realized soon enough, that if I wanted to do the pattern I initially wanted to go for, there would be no space left for a villager's name.
+
+1. My first idea was that when you hover over an villager it will then display the name. While I had this idea in my initial sketch, I realized that this wouldn't be a very good user experience for let's say someone who would be looking for a villager by their name. You can tell from the pictures, but if there are so many villagers to be displayed it might be also better for the used to show their name immediately. Here you can see how I was thinking on how to display the villagers and their names (either above or below):
+
+[[/images/villagername1.png]]
+
+[[/images/villagername2.png]]
+
+2. My second idea was to create more space around the hexagons to leave more room for outside the shape, to add icons and names. I liked the way it looked like. Even though it looked a bit less "connected" with other villagers, the shape really added for me that connectivity between the other villagers. I also started experimented with icons and colors, but I'll adress that later.
+
+[[/images/villagername3.png]]
