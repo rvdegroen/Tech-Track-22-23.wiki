@@ -109,13 +109,13 @@ First I made something in Figma. My first thought was to display all villagers i
 
 ### Sketch 2 | Table Idea with Favourites and More Details
 
-My second sketch is basically a "sequel" of my first sketch, because I basically added things and made it a bit more "finished". I thought maybe I could make a favourite page and display statistics of each villager in there, but I didn't really like what I did with the colors. I made male blue/purple tint and female villagers pink/red/orange tints. Something just didn't felt right. I also wasn't very happy with how I envisioned the whole thing so I just continued with sketching.
+My second sketch is basically a "sequel" of my first sketch, because I added details and made it a bit more "finished" looking by adding images of Animal Crossing characters. I thought maybe I could make a favourite page and display statistics of each villager in there, but I didn't really like what I did with the colors. For male villagers I chose the color scheme in blue and purple tints. For female villagers I chose pink/red/orange tints. Something just didn't felt right with how everything looked. It looked a bit messy for me because of all the colors. I also wasn't very happy with how I envisioned the whole thing so I just continued with sketching.
 
 [[/images/sketch2.png]]
 
 ### Sketch 3 | Different Iterations for Sketch 1 and 2
 
-I wasn't happy with my first 2 sketches so I thought of how to implement a pie chart in a way that looks even the tiniest bit creative (I know it's still a regular pie chart). I also was thinking of a different way to display the villagers. Perhaps the background color of sketch 2 was too overpowering, so I tried a gradient, but I still didn't quite like the look of it. It just didn't "scream" Animcal Crossing.
+I wasn't happy with my first 2 sketches so I thought on how to implement a pie chart in a way that looks even the tiniest bit creative (I know it's still a regular pie chart). I also was thinking of a different way to display the villagers. Perhaps the background color of sketch 2 was too overpowering, so I tried a gradient, but I still didn't quite like the look of it. It just didn't "scream" Animcal Crossing.
 
 [[/images/sketch3.png]]
 
@@ -136,3 +136,17 @@ This is supposed to show how it would look like when the user lands on this page
 This is supposed to show how it would look like when the user has female and normal selected.
 
 [[/images/sketch4b.png]]
+
+### Sketch 5 | Villagers Sorted by Color and Icons
+
+At this point I was a bit tired of Figma, because I felt like I couldn't really think of anything, so I decided to just draw away with a pen on my laptop. I drew the screen and it would show some text on top of the page of what the user needs to do, for example "Click on a villager". Whenever the user clicks on a villager it will basically show by background color, if they're male or female and with an icon in front of their image it would show what species the villager is. The villagers with the same gender and species would be highlighted.
+
+[[/images/sketch5.png]]
+
+### Sketch 6 | Villagers Sorted by Color and Icons 2
+
+I liked sketch 5 and wanted to draw this sketch a bit differently, so that's where this sketch comes into place. Again the sketch starts with a sentece that tells the user on what to do, for example "click on a villager". Underneath that, the "filters" are shown. If nothing has been selected (yet), it will just say by what it will sort, so: "gender", "personality" and "species" instead of what the values are. Underneath that all villagers will show and the user can click on any of them. When the user clicks on one of them the filters on top stating "gender", "personality" and "species" will be filled in with the corresponding value of the villager object. the background or outline will show the gender by color, a border on top will show the personality and an icon will show what species the villager is. The villager that shares these same exact values will also be lit up. My idea was also to add in a calendar with the birthdays of each villager, but I'm not sure if I will do that.
+
+[[/images/sketch6.png]]
+
+When you hover over a villager it will then show the name, but maybe I'll put it underneath, since it might be confusing for the user but I'm not sure about that yet. I also wanted to add a list on the side, so you can scroll each villager by name (unless I'd add the names of the villagers underneath, then it might be unnecessary). Aditionally I want to add that when you click on a villager, you will see an overlay with details about the villager and "similair villagers".
