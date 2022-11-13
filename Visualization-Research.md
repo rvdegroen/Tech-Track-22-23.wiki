@@ -229,6 +229,4 @@ I couldn't really tell wether or not I liked it, so I tried to visualize the who
 
 [[/images/villagername3.png]]
 
-### Definite Choice: The Third Choice
-
 I actually ended up really liking the way I visualized my third idea with the name showing up below. Even though less space between the hexagon shapes created more of a feeling that every villager was really closely connected, this just looked more organized. The shape in my opinion still made the villagers look a bit connected to each other, due to the lines being on each other opposites side horizontally and vertically. I also didn't leave out important data, like the name, so I ended up going for this third and final design.
