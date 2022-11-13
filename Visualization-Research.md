@@ -205,11 +205,11 @@ My first two ideas on how to display a villager's name was to make it a hover. W
 
 I made the screen of how I envisioned this whole idea so I could see what it would look like if I had all villagers displayed with one of them showing up their name. This is what it would have looked like if the name would be displayed above or below the portrait:
 
-1. The name above the portrait
+1. First idea: the name above the portrait
 
 [[/images/villagername1.png]]
 
-2. The name below the portrait
+2. Second idea: the name below the portrait
 
 [[/images/villagername2.png]]
 
@@ -219,11 +219,15 @@ Overall I just kept thinking that this is bad user experience. The name of a vil
 
 For my third idea on how to display the name, I thought if I have more space around the shape for a name, then the name would fit below the portrait. I didn't try the name out above the portrait, because I didn't like the name showing on top near the title and I also needed some of the space above the portrait to visualize some data. Overall, the name below would look less messier in my opinion and that's why I put it below the portrait and this is how it would have looked like:
 
-3. [[/images/villagername3a.png]]
+3. Third idea: the name showing below the portrait at all times
+
+[[/images/villagername3a.png]]
 
 I couldn't really tell wether or not I liked it, so I tried to visualize the whole thing on how it would actually look on the screen:
 
-3. [[/images/villagername3.png]]
+3. Third idea: the name showing below the portrait at all times
+
+[[/images/villagername3.png]]
 
 ### Definite Choice
 
