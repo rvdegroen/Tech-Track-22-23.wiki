@@ -197,30 +197,30 @@ My first (two) idea(s) on how to display a villager's name was to make it a hove
 
 1. The name above the portrait
 
-[[/images/villagersname1a.png]]
+[[/images/villagername1a.png]]
 
 2. The name below the portrait
 
-[[/images/villagersname2a.png]]
+[[/images/villagername2a.png]]
 
 I made the screen of how I invisioned this whole idea so I could see what it would look like if I had all villagers displayed with one of them showing up their name. This is what it would have looked like if the name would be displayed above or below the portrait:
 
 1. The name above the portrait
 
-[[/images/villagersname1.png]]
+[[/images/villagername1.png]]
 
 2. The name below the portrait
 
-[[/images/villagersname2.png]]
+[[/images/villagername2.png]]
 
 Overall I just kept thinking that this is bad user experience. The name of a villager IS crucial information and even though I liked the look of the name being a hover, I could not make it a hover, because of this reason. So I had to think of something else.
 
 For my third idea on how to display the name, I thought if I have more space around the shape for a name, then the name would fit below the portrait. I didn't try the name out above the portrait, because I didn't like the name showing on top near the title and I also needed some of the space above the portrait to visualize some data. Overall, the name below would look less messier in my opinion and that's why I put it below the portrait and this is how it would have looked like:
 
-3. [[/images/villagersname3a.png]]
+3. [[/images/villagername3a.png]]
 
 I couldn't really tell wether or not I liked it, so I tried to visualize the whole thing on how it would actually look on the screen:
 
-3. [[/images/villagersname3.png]]
+3. [[/images/villagername3.png]]
 
 I actually ended up really liking the way I visualized it. Even though less space created more of a feeling that every villager was really connected, this just looked more organized. The shape in my opinion still made the villagers look a bit connected to each other, due to the lines being on each other opposites side horizontally and vertically. I also didn't leave out important data, like the name, so I ended up going for this third and final design.
