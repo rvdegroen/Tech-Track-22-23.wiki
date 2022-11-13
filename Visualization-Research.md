@@ -191,9 +191,9 @@ I thought about pentagons, which is a shape I really like, but when I put severa
 
 The second thing for me to think about was how I would display al the villagers and their names. I really liked the hexagon shape, but I realized soon enough, that if I wanted to do the pattern I initially wanted to go for, there would be no space left for a villager's name.
 
-### Name Hover
+### Name Hover Above & Below
 
-My first (two) idea(s) on how to display a villager's name was to make it a hover. When you hover over a villager's picture, the name of that villagers pops up above their portrait that's in the "shape". I really liked how it looked like, but I kept thinking that that's actually not the "purpose" of a hover. The name of a villager also might be crucial information for the user. I tried to put the name above the portait and also below the portrait to see what it would look like:
+My first two ideas on how to display a villager's name was to make it a hover. When you hover over a villager's picture, the name of that villagers pops up above their portrait that's in the "shape". I really liked how it looked like, but I kept thinking that that's actually not the "purpose" of a hover. The name of a villager also might be crucial information for the user. I tried to put the name above the portait and also below the portrait to see what it would look like:
 
 1. The name above the portrait
 
@@ -203,7 +203,7 @@ My first (two) idea(s) on how to display a villager's name was to make it a hove
 
 [[/images/villagername2a.png]]
 
-I made the screen of how I invisioned this whole idea so I could see what it would look like if I had all villagers displayed with one of them showing up their name. This is what it would have looked like if the name would be displayed above or below the portrait:
+I made the screen of how I envisioned this whole idea so I could see what it would look like if I had all villagers displayed with one of them showing up their name. This is what it would have looked like if the name would be displayed above or below the portrait:
 
 1. The name above the portrait
 
@@ -215,6 +215,8 @@ I made the screen of how I invisioned this whole idea so I could see what it wou
 
 Overall I just kept thinking that this is bad user experience. The name of a villager IS crucial information and even though I liked the look of the name being a hover, I could not make it a hover, because of this reason. So I had to think of something else.
 
+### Name Showing Up Below
+
 For my third idea on how to display the name, I thought if I have more space around the shape for a name, then the name would fit below the portrait. I didn't try the name out above the portrait, because I didn't like the name showing on top near the title and I also needed some of the space above the portrait to visualize some data. Overall, the name below would look less messier in my opinion and that's why I put it below the portrait and this is how it would have looked like:
 
 3. [[/images/villagername3a.png]]
@@ -223,4 +225,6 @@ I couldn't really tell wether or not I liked it, so I tried to visualize the who
 
 3. [[/images/villagername3.png]]
 
-I actually ended up really liking the way I visualized it. Even though less space created more of a feeling that every villager was really connected, this just looked more organized. The shape in my opinion still made the villagers look a bit connected to each other, due to the lines being on each other opposites side horizontally and vertically. I also didn't leave out important data, like the name, so I ended up going for this third and final design.
+### Definite Choice
+
+I actually ended up really liking the way I visualized my third idea with the name showing up below. Even though less space between the hexagon shapes created more of a feeling that every villager was really closely connected, this just looked more organized. The shape in my opinion still made the villagers look a bit connected to each other, due to the lines being on each other opposites side horizontally and vertically. I also didn't leave out important data, like the name, so I ended up going for this third and final design.
