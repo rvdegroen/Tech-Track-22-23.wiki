@@ -195,21 +195,21 @@ The second thing for me to think about was how I would display al the villagers 
 
 My first two ideas on how to display a villager's name was to make it a hover. When you hover over a villager's picture, the name of that villagers pops up above their portrait that's in the "shape". I really liked how it looked like, but I kept thinking that that's actually not the "purpose" of a hover. The name of a villager also might be crucial information for the user. I tried to put the name above the portait and also below the portrait to see what it would look like:
 
-1. The name above the portrait
+1. First idea: the name above the portrait
 
 [[/images/villagername1a.png]]
 
-2. The name below the portrait
+2. Second idea: the name below the portrait
 
 [[/images/villagername2a.png]]
 
 I made the screen of how I envisioned this whole idea so I could see what it would look like if I had all villagers displayed with one of them showing up their name. This is what it would have looked like if the name would be displayed above or below the portrait:
 
-1. First idea: the name above the portrait
+1. First idea in full screen
 
 [[/images/villagername1.png]]
 
-2. Second idea: the name below the portrait
+2. Second idea in full screen
 
 [[/images/villagername2.png]]
 
@@ -225,7 +225,7 @@ For my third idea on how to display the name, I thought if I have more space aro
 
 I couldn't really tell wether or not I liked it, so I tried to visualize the whole thing on how it would actually look on the screen:
 
-3. Third idea: the name showing below the portrait at all times
+3. Third idea in full screen
 
 [[/images/villagername3.png]]
 
