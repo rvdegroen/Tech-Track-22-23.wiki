@@ -9,11 +9,11 @@
 
 I wanted to do the visualization research after I knew what [my idea](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Ideas) was gonna be, so I knew what I was gonna look for inspiration-wise.
 
-My [chosen idea](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Ideas) is: to create an application with information about all villagers in the Animal Crossing New Horizons game.
+My [chosen idea](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Ideas) is: to create an application with information about all villagers in the Animal Crossing New Horizons game and this is the idea I'll be looking for inspiration.
 
 # Inspiration Projects
 
-While looking for a dataset, I stumbled upon this Animal Crossing New Horizons API: https://github.com/alexislours/ACNHAPI, there is a section that says "Projects using this data". I looked at all the links and I found the following links most interest:
+While looking for a dataset, I stumbled upon this Animal Crossing New Horizons API: https://github.com/alexislours/ACNHAPI, there is a section that says "Projects using this data". I looked at all the links and I found the following links most interesting:
 
 1. https://critterpedia-plus.mutoo.im/#/discovery/insects
 
@@ -71,6 +71,12 @@ I also went to look for different inspiration that just shows data.
 
    [[/images/online3.png]]
 
+   4. https://observablehq.com/@d3/zoomable-circle-packing
+
+   - I liked this visualization, because it was shown as an example of what you could do by using the d3.js library. What I found most interesting, was that you can zoom into a circle and continously click on the circles within the circles. I'm just not sure if I really want to implement this idea into my concept.
+
+   [[/images/online4.png]]
+
 # My Own Visualizations
 
 I made different "sketches" in Figma. I used the inspiration from above to do this. To make my sketches, I first needed to know what information I am going to use.
@@ -93,9 +99,19 @@ This logged the following, which is also the information I'll be mainly working 
 
 ## Moodboard
 
-I made a moodboard so I could work more on my sketches. I just like filling in the colors to see what it kinda should look like, because that also gives me inpspiration. To also grab a taste of the style of the ACNH game, I made this moodboard here below:
+I made a moodboard so I could work more on my sketches. I just like filling in the colors to see what it kinda should look like, because that also gives me inpspiration. To also grab a taste of the style of the ACNH game, I made two moodboards.
+
+1. Moodboard 1 | Discovering the Style
 
 [[/images/Moodboard.png]]
+
+I was looking at other people's screenshots from the game and I realized that every color differs due to the screenshots being somewhat pixelated. In the end I really didn't like this moodboard because I didn't really feel like I had a clear idea of what my style was going to be.
+
+2. Moodboard 2 | Discovering my Style
+
+[[/images/Moodboard2.png]]
+
+For this second moodboard, I just decided that I will just take screenshots of the game myself and create a moodboard out of it. In this moodboard you see what style I'm going for. I feel like it's less out of place for me and I have a clearer idea of what the style is going to be.
 
 ## Sketches
 
@@ -157,13 +173,13 @@ I liked sketch 5 and wanted to draw this sketch a bit differently, so that's whe
 
 6. When you hover over a villager it will then show the name, but maybe I'll put it underneath, since it might be confusing for the user but I'm not sure about that yet. I also wanted to add a list on the side, so you can scroll each villager by name (unless I'd add the names of the villagers underneath, then it might be unnecessary). Aditionally I want to add that when you click on a villager, you will see an overlay with details about the villager and "similair villagers".
 
-# From Sketch to Lofi
+# From Sketch to Lo-Fi
 
 During this proces I finalized my sketch and started working on my lofi. For this process I based everything on my 6th sketch. For reference my 6th sketch:
 
 [[/images/sketch6.png]]
 
-## The Shape
+## 1. The Shape
 
 First I thought how I wanted to visualize my villagers. I tried rectangles, I tried circles, if I tried triangles, I wouldn't even have enough space to show the head of a villager and overall none of these shapes really spoke to me.
 
@@ -171,16 +187,40 @@ I thought about pentagons, which is a shape I really like, but when I put severa
 
 [[/images/theshape.png]]
 
-## How to Display the Names
+## 2. How to Display the Names
 
-The second thing for me to think about was how I would display al the villagers, but also their names. I really liked the hexagon shape, but I realized soon enough, that if I wanted to do the pattern I initially wanted to go for, there would be no space left for a villager's name.
+The second thing for me to think about was how I would display al the villagers and their names. I really liked the hexagon shape, but I realized soon enough, that if I wanted to do the pattern I initially wanted to go for, there would be no space left for a villager's name.
 
-1. My first idea was that when you hover over an villager it will then display the name. While I had this idea in my initial sketch, I realized that this wouldn't be a very good user experience for let's say someone who would be looking for a villager by their name. You can tell from the pictures, but if there are so many villagers to be displayed it might be also better for the used to show their name immediately. Here you can see how I was thinking on how to display the villagers and their names (either above or below):
+### Name Hover
 
-[[/images/villagername1.png]]
+My first (two) idea(s) on how to display a villager's name was to make it a hover. When you hover over a villager's picture, the name of that villagers pops up above their portrait that's in the "shape". I really liked how it looked like, but I kept thinking that that's actually not the "purpose" of a hover. The name of a villager also might be crucial information for the user. I tried to put the name above the portait and also below the portrait to see what it would look like:
 
-[[/images/villagername2.png]]
+1. The name above the portrait
 
-2. My second idea was to create more space around the hexagons to leave more room for outside the shape, to add icons and names. I liked the way it looked like. Even though it looked a bit less "connected" with other villagers, the shape really added for me that connectivity between the other villagers. I also started experimented with icons and colors, but I'll adress that later.
+[[/images/villagersname1a.png]]
 
-[[/images/villagername3.png]]
+2. The name below the portrait
+
+[[/images/villagersname2a.png]]
+
+I made the screen of how I invisioned this whole idea so I could see what it would look like if I had all villagers displayed with one of them showing up their name. This is what it would have looked like if the name would be displayed above or below the portrait:
+
+1. The name above the portrait
+
+[[/images/villagersname1.png]]
+
+2. The name below the portrait
+
+[[/images/villagersname2.png]]
+
+Overall I just kept thinking that this is bad user experience. The name of a villager IS crucial information and even though I liked the look of the name being a hover, I could not make it a hover, because of this reason. So I had to think of something else.
+
+For my third idea on how to display the name, I thought if I have more space around the shape for a name, then the name would fit below the portrait. I didn't try the name out above the portrait, because I didn't like the name showing on top near the title and I also needed some of the space above the portrait to visualize some data. Overall, the name below would look less messier in my opinion and that's why I put it below the portrait and this is how it would have looked like:
+
+3. [[/images/villagersname3a.png]]
+
+I couldn't really tell wether or not I liked it, so I tried to visualize the whole thing on how it would actually look on the screen:
+
+3. [[/images/villagersname3.png]]
+
+I actually ended up really liking the way I visualized it. Even though less space created more of a feeling that every villager was really connected, this just looked more organized. The shape in my opinion still made the villagers look a bit connected to each other, due to the lines being on each other opposites side horizontally and vertically. I also didn't leave out important data, like the name, so I ended up going for this third and final design.
