@@ -1,9 +1,11 @@
 # Table of Contents
 
-- [](#)
-- [](#)
-- [](#)
-- [](#)
+- [Table of Contents](#table-of-contents)
+- [Visualization Research & My Idea](#visualization-research---my-idea)
+- [Inspiration Projects](#inspiration-projects)
+- [Data Visualization Inspirations](#data-visualization-inspirations)
+- [My Own Visualizations](#my-own-visualizations)
+- [From Sketch to Lo-Fi](#from-sketch-to-lo-fi)
 
 # Visualization Research & My Idea
 
