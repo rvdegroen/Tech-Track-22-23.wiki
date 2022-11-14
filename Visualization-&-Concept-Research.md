@@ -1,17 +1,18 @@
 # Table of Contents
 
-- [Table of Contents](#table-of-contents)
 - [Visualization Research & My Idea](#visualization-research---my-idea)
 - [Inspiration Projects](#inspiration-projects)
 - [Data Visualization Inspirations](#data-visualization-inspirations)
 - [My Own Visualizations](#my-own-visualizations)
 - [From Sketch to Lo-Fi](#from-sketch-to-lo-fi)
 
-# Visualization Research & My Idea
+# What to Expect on This Page
 
 I wanted to do the visualization research after I knew what [my idea](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Ideas) was gonna be, so I knew what I was gonna look for inspiration-wise.
 
 My [chosen idea](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Ideas) is: to create an application with information about all villagers in the Animal Crossing New Horizons game and this is the idea I'll be looking for inspiration.
+
+On this page, I'll be talking about my inspirations, I'll be showing you sketches for a concept and finally I'll also be showing you a Lo-Fi for my concept, due to it being such a long and detailed (design) research process.
 
 # Inspiration Projects
 
