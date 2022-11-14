@@ -302,7 +302,7 @@ I had the idea the just put it on the screen but after thinking about it, I real
 
 [[/images/visdata2a.png]]
 
-I thought it would make sense to connect the villager with the legend by the same icons and colors, to emphasize the connection between information that is shown on the villagers portrait as well as in the legend. I do want to add that from this process on I actually forgot what the purpose was of these "legend buttons". It was basically so that you can remove a trait but I honestly think I would want to implement too much then, so I just thought of it that when you click on the legend buttons, it will just give you a pop-up of what a female gender is or what a peppy personality is supposed to mean for example.
+I thought it would make sense to connect the villager with the legend by the same icons and colors, to emphasize the connection between information that is shown on the villagers portrait as well as in the legend. I do want to add that from this process on I actually forgot what the purpose was of these "legend buttons". At this stage, they looked like buttons but didn't act like buttons. This is something I didn't realize at the time and will change later in the section of "3. Adding similair villager" .
 
 3. Adding similair villagers
 
@@ -332,7 +332,38 @@ I also changed the position of "similair villagers". I figured out pretty quickl
 
 [[/images/visdata5a.png]]
 
-These last two images is what I'll be using for my final design.
+I really liked the user interface at this point, but several changes still needed to be made:
+
+- I didn't like seeing all villagers together with the similair villagers, because one similair villager could be all the way on the top of the page and the other could be all the way on the bottom.
+- The buttons of the user interface, that actually don't act like a button, but as a legend.
+
+For the first point, I changed the page so that when you select a villager, it shows you only the selected villager and similair villagers (underneath the user interface):
+
+[[/images/visdata7.png]]
+
+Now it's even more clear which villager is the "selected villager". You can de-select the villager by simply clicking on a different villager or by clicking on the x button of the selected of villager or by simply clicking.
+
+For the second point I made three different designs which I will each adress individually:
+
+This is a design I made on how I actually designed the hexagons. So I gave the border a pink color for gender, I placed the icon of the personality on the top border of the personality name (peppy) and I showed the species as an icon. Overall it didn't seemed very cohesive, mainly because it actually bothered me that the way I visualized these things wasn't in a similair way. It wasn't in an icon next to the text. It just seemed all over the place for me.
+
+[[/images/visdata7a.png]]
+
+[[/images/visdata7a2.png]]
+
+For my second design, I maade it the way that I thought my previous design was lacking: cohesion. I thought I liked it until I put the design into the screen and then I realized that the rainbow icon looks like a telephone which caused me a second of confusion and I'm the one who made it! If this caused me confusion now, I could only imagine it being even more confusing for the user, so I made a third design.
+
+[[/images/visdata7b.png]]
+
+[[/images/visdata7b2.png]]
+
+For my third design, I basically used me previous design and the first design together. I used the icon idea for gender and species and I used the upper border with the icon on top idea for the personality.
+
+[[/images/visdata7c.png]]
+
+[[/images/visdata7c2.png]]
+
+These two final changes is what sort of finalized my Lo-Fi design.
 
 ### 4 Filter villagers by the first letter in their name
 
