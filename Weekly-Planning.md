@@ -66,3 +66,13 @@ We had a guest lecture from Wimer Hazenberg from Clarify, who explained how they
 ## Tested my API
 
 I tested the API that I'm gonna be working with for the first time in codepen: https://codepen.io/rvdegroen/pen/XWYdoaX. You can read about this on the [Coding Experiments](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Coding-Experiments/) page.
+
+## Finalized Visualization Research
+
+I looked this week for inspiration for my concept design. You can read all about this on the [visualization & concept research page](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Visualization-&-Concept-Research)
+
+## Finalized a Lo-Fi and Concept Research
+
+I finished this week some sort of Lo-Fi. It was a very long and detailed design research process, because I kept seeing faults and I just wanted to make something that I was happy about. Because it was such a long process in which I made multiple iterations and choices, I put this together on my Visualization research page. You can read all about this proces on the [visualization & concept research page](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Visualization-&-Concept-Research).
+
+# Week 4
