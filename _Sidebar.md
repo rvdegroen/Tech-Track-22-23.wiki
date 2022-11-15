@@ -18,7 +18,6 @@
 - [Terminology](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Terminology) ✔
 - [Scroll Snap](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Scroll-Snap) ❗
 - [Storytelling](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Storytelling)
-
 - [Javascript Notes](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Javascript-Notes)
 
 ## Guest Lectures
