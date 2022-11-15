@@ -12,7 +12,7 @@
 - [Ideas](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Ideas) ✔
 - [Concept](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept)
 - [Concept Visualizations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations) ❗
-- [Data Structure](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Data-Structure)
+- [Data Structure](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Data-Structure) ❗
 
 ## Technical Research
 
