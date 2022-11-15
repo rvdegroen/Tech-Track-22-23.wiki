@@ -7,7 +7,13 @@
 
 # My Concept
 
+My concept is about finding similair villagers. This similairity is based on gender, personality and species.
+
 # Why this Concept?
+
+# Why Choosing Certain Characteristics?
+
+I chose to base my similairities on gender, personality and species, because the gender of each personality is actually always the same. This is because for each gender there are different personalities, so I thought to base similairities on gender and personality alone isn't enough. A big part of a villager is of course how they look like, so I thought it would be fun to add species also as a similairity characteristic with the idea that If a villager looks the same as other villagers, how is it not a similairity?
 
 # Storytelling | The Story Behind my Concept
 

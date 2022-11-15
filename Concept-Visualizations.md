@@ -5,9 +5,7 @@
 - [](#)
 - [](#)
 
-# About Concept Visualizations & My Lo-Fi
-
-## What to Expect from This Page
+# What to Expect from This Page
 
 This page is specifically for my Hi-Fi and how my concept looks like. I'll be showing you (the reader) what I had planned for my original design and what I was able to pull of design-wise in code. I will not be talking about my Lo-Fi on this page.
 
