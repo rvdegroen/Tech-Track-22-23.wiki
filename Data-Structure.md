@@ -16,18 +16,22 @@ I'm using a [Animal Crossing RESTful API for "critters, fossils, art, music, fur
 
 # Testing my API
 
-First I looked at the [documentation of the ACNH API](https://acnhapi.com/doc#tag/Villagers) and I decided I wanted to be able to fetch villagers in the console.
+First I looked at the [documentation of the ACNH API](https://acnhapi.com/doc#tag/Villagers) and I decided I wanted to be able to fetch villagers in a the console. I did this in codepen and I'll be using codepen during my projects alot, just because it's easy to test small sections of code into the console, withour accidentally changing anything in your own code.
 
-I tried fetching all villagers I tried this out in the following codepen: https://codepen.io/rvdegroen/pen/XWYdoaX. For me this showed that my API worked the way it was supposed to and that I could use it for my project.
+I fetched the villagers with the following code:
 
-# Transforming Data
+```
+// How to fetch all villagers globally
+fetch("https://acnhapi.com/v1a/villagers/")
+.then((response) => response.json())
+.then((data) => console.log(data));
+```
 
-To work with
+This printed every villager in the console, which gave me the conclusion that my code was working and I could continue with this project.
 
-On this page I'll be going ino how I transformed or cleaned my data, which enables me to parse the data before using it in the website.
+# Transforming the Data
 
+[something about not being able to use fetch in the global scope, so i need to put it in an async function (because the data could load slow and it could result in an error)]
 [week 4]
 
-- You're using at least one source of data.
-- You've either documented the process of transforming / cleaning this data, or have written code that enables you to parse the data before using it in the website
-- You're using at least one (non-micro) library or framework, and utlize this in a useful manner.
+For this project I only want to fetch the data I need and to do this I need to transform the data.
