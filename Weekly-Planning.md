@@ -65,23 +65,23 @@ We had a guest lecture from Wimer Hazenberg from Clarify, who explained how they
 
 ## Tested my API
 
-I tested the API that I'm gonna be working with for the first time in codepen: https://codepen.io/rvdegroen/pen/XWYdoaX. You can read about this on the [Coding Experiments](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Coding-Experiments/) page.
+I tested the API that I'm gonna be working with for the first time in codepen: https://codepen.io/rvdegroen/pen/XWYdoaX. You can read about this on the [data structure](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Data-Structure/) page.
 
 ## Finalized Visualization Research
 
-I looked this week for inspiration for my concept design. You can read all about this on the [visualization & concept research page](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Visualization-&-Concept-Research)
+I looked this week for inspiration for my concept design. You can read all about this on the [visualization & concept research](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Visualization-&-Concept-Research) page.
 
 ## Finalized a Lo-Fi and Concept Research
 
-I finished this week some sort of Lo-Fi. It was a very long and detailed design research process, because I kept seeing faults and I just wanted to make something that I was happy about. Because it was such a long process in which I made multiple iterations and choices, I put this together on my Visualization research page. You can read all about this proces on the [visualization & concept research page](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Visualization-&-Concept-Research).
+I finished this week some sort of Lo-Fi. It was a very long and detailed design research process, because I kept seeing faults and I just wanted to make something that I was happy about. Because it was such a long process in which I made multiple iterations and choices, I put this together on my [visualization & concept research](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Visualization-&-Concept-Research) page.
 
 # Week 4
 
-This week I wrote about my concept on my [concept page](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept). I made a Hi-Fi of my concept, which you can read about on my [concept visualizations page](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations). We also had a guest lecture of Roos Verkade. I also did the usual homework.
+This week I wrote about my concept on my [concept](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept) page. I made a Hi-Fi of my concept, which you can read about on my [concept visualizations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations) page. We also had a guest lecture of Roos Verkade. I also did the usual homework.
 
 ## Working on My Concept
 
-Last week I finalized my concept in a Lo-Fi style. This week I turned my Lo-Fi into a Hi-Fi (look at my [concept visualizations page](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations)). I also wrote a bit about my concept on my [concept page](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept). The concept visualizations page is still a work in progress, as I'll be adding the final screens that shows how the end result with all the coding looks like.
+Last week I finalized my concept in a Lo-Fi style. This week I turned my Lo-Fi into a Hi-Fi (look at my [concept visualizations page](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations). I also wrote a bit about my concept on my [concept](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept) page. The concept visualizations page is still a work in progress, as I'll be adding the final screens that shows how the end result with all the coding looks like.
 
 ## Guest Lecture Roos Verkade
 
@@ -89,4 +89,4 @@ This week we had a guest lecture from Roos Verkade.
 
 ## Video About Scroll Snap from Adam Argyle
 
-As homework we had to watch a [video](https://www.youtube.com/watch?v=34zcWFLCDIc) about scroll snap from Adam Argyle. I took notes about this video, which you can read about on my [scroll snap page](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Scroll-Snap). [my thoughts on this video]
+As homework we had to watch a [video](https://www.youtube.com/watch?v=34zcWFLCDIc) about scroll snap from Adam Argyle. I took notes about this video, which you can read about on my [scroll snap](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Scroll-Snap) page. [my thoughts on this video]
