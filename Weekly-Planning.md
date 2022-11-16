@@ -89,4 +89,4 @@ This week we had a guest lecture from Roos Verkade.
 
 ## Video About Scroll Snap from Adam Argyle
 
-As homework we had to watch a [video](https://www.youtube.com/watch?v=34zcWFLCDIc) about scroll snap from Adam Argyle. I took notes about this video, which you can read about on my [scroll snap](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Scroll-Snap) page. [my thoughts on this video]
+As homework we had to watch a [video](https://www.youtube.com/watch?v=34zcWFLCDIc) about scroll snap from Adam Argyle. I took notes about this video, which you can read about on my [scroll snap](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Css) page. [my thoughts on this video]

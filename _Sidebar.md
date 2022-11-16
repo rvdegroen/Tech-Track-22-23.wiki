@@ -19,10 +19,8 @@
 - [Vite](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Vite) ❗
 - [D3](https://github.com/rvdegroen/Tech-Track-22-23/wiki/D3) ❗
 - [GSAP](https://github.com/rvdegroen/Tech-Track-22-23/wiki/GSAP) ❗
-- [Css](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Css)
-- [Animating in Css](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Animating-in-Css)
+- [Css Animations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Css-Animations) ❗
 - [Terminology](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Terminology) ✔
-- [Scroll Snap](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Scroll-Snap) ❗
 - [Storytelling](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Storytelling)
 - [Javascript Notes](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Javascript-Notes)
 
