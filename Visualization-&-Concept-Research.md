@@ -112,7 +112,7 @@ I was looking at other people's screenshots from the game and I realized that ev
 
 2. Moodboard 2 | Discovering my Style
 
-[[/images/Moodboard2.png]]
+[[/images/moodboard2.png]]
 
 For this second moodboard, I just decided that I will just take screenshots of the game myself and create a moodboard out of it. In this moodboard you see what style I'm going for. I feel like it's less out of place for me and I have a clearer idea of what the style is going to be.
 
