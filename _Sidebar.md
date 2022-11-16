@@ -28,7 +28,7 @@
 
 - [Cas Obdamn](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Cas-Obdamn) ✔
 - [Wimer Hazenberg](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Wimer-Hazenberg) ✔
-- [Roos Verkade](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Roos-Verkade)
+- [Roos Verkade](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Roos-Verkade) ✔
 
 ## Process
 

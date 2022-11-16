@@ -44,7 +44,9 @@ If you know what the central question is: what do I want to communicte? Then you
 
 There are different form of interactive complexity.
 
-[see sketch]
+[[/images/sketchnotes1.png]]
+
+[[/images/sketchnotes2.png]]
 
 Once you know what you want to communicate, you know how you would want to user to interact with your data and you know what interaction to use. Not all interaction forms are fit for every story you would want to communicate.
 
@@ -97,4 +99,4 @@ Source: https://en.wikipedia.org/wiki/Nederlandse_Omroep_Stichting
 
 ## Reflection
 
-I liked the way the present
+I liked the whole presentation. It was really easy to follow along with all of her points. The example projects she used really added to understanding certain things in her presentation, such as the complexity of each interaction within a project. I also liked the way she presented. Overall a very good and enjoyable presentation in my opinion.
