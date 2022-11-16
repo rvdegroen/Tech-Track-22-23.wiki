@@ -85,7 +85,7 @@ Last week I finalized my concept in a Lo-Fi style. This week I turned my Lo-Fi i
 
 ## Guest Lecture Roos Verkade
 
-This week we had a guest lecture from Roos Verkade.
+This week we had a guest lecture from Roos Verkade which I really enjoyed. You can read my notes and my reflection on [this page](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Roos-Verkade).
 
 ## Video About Scroll Snap from Adam Argyle
 
