@@ -11,9 +11,9 @@ This page is all about Css and to be more specific: animating in Css. Everything
 
 # How do we Animate in CSS?
 
-# Transitions
+## Transitions
 
-# Keyframes
+## Keyframes
 
 # Scroll Snap
 
