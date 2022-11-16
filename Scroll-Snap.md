@@ -11,7 +11,17 @@ This page is actually a documentation of this [video](https://www.youtube.com/wa
 
 # Glossary or Terminology
 
-2.52
+**Root Scroller**
+Top most scroller. Typically the `HTML` tag.
+
+**Implicit scroller**
+A nested scroller or any scroller that's not the root scroller.
+
+**Scrollport**
+The viewport frame of a scroller.
+
+**Scroll axis**
+A 2D coordinates system to translate along.
 
 # How to Use Snap Scrolling?
 
