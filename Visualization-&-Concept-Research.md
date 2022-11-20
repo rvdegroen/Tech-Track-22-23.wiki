@@ -100,22 +100,6 @@ This logged the following, which is also the information I'll be mainly working 
 
 [[/images/console.png]]
 
-## Moodboard
-
-I made a moodboard so I could work more on my sketches. I just like filling in the colors to see what it kinda should look like, because that also gives me inpspiration. To also grab a taste of the style of the ACNH game, I made two moodboards.
-
-1. Moodboard 1 | Discovering the Style
-
-[[/images/Moodboard.png]]
-
-I was looking at other people's screenshots from the game and I realized that every color differs due to the screenshots being somewhat pixelated. In the end I really didn't like this moodboard because I didn't really feel like I had a clear idea of what my style was going to be.
-
-2. Moodboard 2 | Discovering my Style
-
-[[/images/moodboard2.png]]
-
-For this second moodboard, I just decided that I will just take screenshots of the game myself and create a moodboard out of it. In this moodboard you see what style I'm going for. I feel like it's less out of place for me and I have a clearer idea of what the style is going to be.
-
 ## Sketches
 
 Here you can see different "sketches" I made. I like to work in Figma, because it's easy and quick and sometimes I just like to draw (preferably digitally), depending on what mood I'm in.
@@ -174,7 +158,25 @@ I liked sketch 5 and wanted to draw this sketch a bit differently, so that's whe
 
 [[/images/sketch6.png]]
 
-6. When you hover over a villager it will then show the name, but maybe I'll put it underneath, since it might be confusing for the user but I'm not sure about that yet. I also wanted to add a list on the side, so you can scroll each villager by name (unless I'd add the names of the villagers underneath, then it might be unnecessary). Aditionally I want to add that when you click on a villager, you will see an overlay with details about the villager and "similair villagers".
+6. When you hover over a villager it will then show the name, but maybe I'll put it underneath, since it might be confusing for the user but I'm not sure about that yet. I also wanted to add a list on the side, so you can scroll each villager by name (unless I'd add the names of the villagers underneath, then it might be unnecessary). Aditionally I want to add that when you click on a villager, you will see an overlay with details about the villager and "similar villagers".
+
+## Moodboard
+
+I made a moodboard so I could use this later for my Hi-Fi design. I put it here because it's just another visualization I made that also had a process. I'll mention my moodboard again in [concept visualizations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations) but without the different versions of moodboards.
+
+For my first moodboard, I used images from the internet. I just googled "Animal Crossing New Horizons" and used the first few pictures I could find of the user interface within the game. While making this moodboard, I realized that every color differs from each other. After all, the original images were quite pixelated, causing the different shade of colors for example in the text and other areas of the image. I still tried to make it a moodboad, but I really wasn't happy with it.
+
+1. Moodboard 1 | Discovering the Style
+
+[[/images/Moodboard.png]]
+
+For my second moodboard, I wanted to use better pictures as a source. For this reason, I started up the game myself and started making my own screenshots from the game. For the font, I googled around and stumbled on [this reddit post](https://www.reddit.com/r/AnimalCrossing/comments/gmz7u2/ever_wondered_what_font_they_use_in_new_horizons/). I think it speaks for itself, but it basically states the fonts that are used in the game. Of course I've added this information also in my moodboard.
+
+2. Moodboard 2 | Discovering my Style
+
+[[/images/moodboard2.png]]
+
+Overall I was pretty happy with my 2nd moodboard and I decided that I'll be using this moodboard for in my final project.
 
 # From Sketch to Lo-Fi
 
@@ -244,7 +246,7 @@ To give you a reminder of what I initially had sketched out and additional thing
 
 1. I wanted to show the gender, species and personality in or around the border of each villager's portrait
 2. I wanted to put all of this information of the villager on top of the page as well, almost acting like some "legend" of the visualization
-3. I wanted to connect similair villagers by the same personality, gender and species (all three things need to be the same)
+3. I wanted to connect similar villagers by the same personality, gender and species (all three things need to be the same)
 4. I want to be able to filter villagers by the first letter in their name
 
 [[/images/sketch6.png]]
@@ -257,7 +259,7 @@ I did alot of editing for this Figma itself. I tried out different colors, I tri
 
 1. Selecting a villager
 
-This isn't exactly something I've mentioned before, but it's definitely something I have thought about: "how do you show you have a villager selected". So to show that you have a villager selected, I chose so that you have the border AS WELL AS the name are selected. Later on I'll be talking about similair villagers, which the border from you will see lit up on the screen, but not their name. This is really the way how I decided I distinguished these two.
+This isn't exactly something I've mentioned before, but it's definitely something I have thought about: "how do you show you have a villager selected". So to show that you have a villager selected, I chose so that you have the border AS WELL AS the name are selected. Later on I'll be talking about similar villagers, which the border from you will see lit up on the screen, but not their name. This is really the way how I decided I distinguished these two.
 
 [[/images/dataper1.png]]
 
@@ -277,13 +279,13 @@ Then I thought of using icons. If icons could somehow display the level of energ
 
 4. Species
 
-I knew from my initial sketch, that I wanted to make an icon that would display some sort of similair animal that had to do with the villager's species. Here below you can see my two sketches on different icons. I really didn't like the first one. It just looked so big and ugly. I also didn't like the round shape. I felt like it just didn't quite fit with the hexagon for me. In the end I chose for a tiny square shape with a diagonal icon in it of an ant. I liked the icon to be diagonal, because it kind of follows the hexagon shape underneath, which to me is making it look interesting and fitted in a way.
+I knew from my initial sketch, that I wanted to make an icon that would display some sort of similar animal that had to do with the villager's species. Here below you can see my two sketches on different icons. I really didn't like the first one. It just looked so big and ugly. I also didn't like the round shape. I felt like it just didn't quite fit with the hexagon for me. In the end I chose for a tiny square shape with a diagonal icon in it of an ant. I liked the icon to be diagonal, because it kind of follows the hexagon shape underneath, which to me is making it look interesting and fitted in a way.
 
 [[/images/dataper4.png]]
 
 ### 2/3 The legend & Connecting villagers
 
-During the process point two and three seemed to overlap, this is why I put both of them in one section. Point two was "I wanted to put all of this information of the villager on top of the page as well, almost acting like some "legend" of the visualization" and point three was "I wanted to connect similair villagers by the same personality, gender and species (all three things need to be the same)".
+During the process point two and three seemed to overlap, this is why I put both of them in one section. Point two was "I wanted to put all of this information of the villager on top of the page as well, almost acting like some "legend" of the visualization" and point three was "I wanted to connect similar villagers by the same personality, gender and species (all three things need to be the same)".
 
 To start off, I want to make clear what this "legend" and "connecting villagers" component is meant for in my design: This is basically going to act as some sort of "legend" as well as some "summary" of the icons and details shown on the page that's about the villager. It's supposed to give a clearer understanding to the user what they see on the screen.
 
@@ -305,23 +307,23 @@ I had the idea the just put it on the screen but after thinking about it, I real
 
 [[/images/visdata2a.png]]
 
-I thought it would make sense to connect the villager with the legend by the same icons and colors, to emphasize the connection between information that is shown on the villagers portrait as well as in the legend. I do want to add that from this process on I actually forgot what the purpose was of these "legend buttons". At this stage, they looked like buttons but didn't act like buttons. This is something I didn't realize at the time and will change later in the section of "3. Adding similair villager" .
+I thought it would make sense to connect the villager with the legend by the same icons and colors, to emphasize the connection between information that is shown on the villagers portrait as well as in the legend. I do want to add that from this process on I actually forgot what the purpose was of these "legend buttons". At this stage, they looked like buttons but didn't act like buttons. This is something I didn't realize at the time and will change later in the section of "3. Adding similar villager" .
 
-3. Adding similair villagers
+3. Adding similar villagers
 
-The next step I was thinking of was on "how do I add similair villagers and how do I visualize this".
+The next step I was thinking of was on "how do I add similar villagers and how do I visualize this".
 
 [[/images/dataper1.png]]
 
-First I thought of "how do I show similair villagers on the screen": by using the same icons and add it to the portrait. I also wanted to bring "more" attention to these similair villagers and icons alone didn't cut it for me, that's why I also highlighted the border, without the name. This way I also distinguised a villager that was similair vs a villager that is selected (I mentioned this before). Keep in mind that in order to have villagers be "similair", they need to have all three detail traits shown in the legend to be similair.
+First I thought of "how do I show similar villagers on the screen": by using the same icons and add it to the portrait. I also wanted to bring "more" attention to these similar villagers and icons alone didn't cut it for me, that's why I also highlighted the border, without the name. This way I also distinguised a villager that was similar vs a villager that is selected (I mentioned this before). Keep in mind that in order to have villagers be "similar", they need to have all three detail traits shown in the legend to be similar.
 
 [[/images/visdata3.png]]
 
 [[/images/visdata3a.png]]
 
-Then I thought of "how do I show similair villagers in the legend", because I had a legend that sums up details on the screen, so it just made sense to me to also put in this section "similair villager". The section "simialir villager" has a different function so I didn't want it to be exactly in the legend part, just near it. First I thought of putting it on the left or right, but I imagined having more similair villagers and I really didn't like the idea. It looked "uneven" somehow (more data on the right side) and it just didn't look balanced.
+Then I thought of "how do I show similar villagers in the legend", because I had a legend that sums up details on the screen, so it just made sense to me to also put in this section "similar villager". The section "simialir villager" has a different function so I didn't want it to be exactly in the legend part, just near it. First I thought of putting it on the left or right, but I imagined having more similar villagers and I really didn't like the idea. It looked "uneven" somehow (more data on the right side) and it just didn't look balanced.
 
-4. Changed the color of the legend and similair villagers shown differently
+4. Changed the color of the legend and similar villagers shown differently
 
 I started thinking that I actually didn't like the legend to be shown in just the color of the gender. It just didn't make any sense, so I changed the color that would fit with whatever it displayed AND the icon that was being used for display. So for female, I kept it in the same color that displays the gender. For peppy, I chose the "brightest" color that screams "excitement" in the rainbow icon and for anteater I chose the same color as the icon, as well because ants remind me of dirt (maybe a dark grey would have been a better fit). Then again, this isn't the definite look of it all. It's just about the idea behind it for now.
 
@@ -329,7 +331,7 @@ I started thinking that I actually didn't like the legend to be shown in just th
 
 [[/images/visdata4a.png]]
 
-I also changed the position of "similair villagers". I figured out pretty quickly that I wanted it on top. It just made sense. The whole legend thing was centered, so it made sense to center this was well but then underneath the legend as additional information about the villager. You can also click on the similair villager and it will then jump to that similair villager (without you having select the villager, otherwise the legend would change). I found this a pretty genius idea, so I decided to think about how it would look like with more villagers and maybe a user doesn't wants to see it and it's in the way then they can hide it:
+I also changed the position of "similar villagers". I figured out pretty quickly that I wanted it on top. It just made sense. The whole legend thing was centered, so it made sense to center this was well but then underneath the legend as additional information about the villager. You can also click on the similar villager and it will then jump to that similar villager (without you having select the villager, otherwise the legend would change). I found this a pretty genius idea, so I decided to think about how it would look like with more villagers and maybe a user doesn't wants to see it and it's in the way then they can hide it:
 
 [[/images/visdata5.png]]
 
@@ -337,10 +339,10 @@ I also changed the position of "similair villagers". I figured out pretty quickl
 
 I really liked the user interface at this point, but several changes still needed to be made:
 
-- I didn't like seeing all villagers together with the similair villagers, because one similair villager could be all the way on the top of the page and the other could be all the way on the bottom.
+- I didn't like seeing all villagers together with the similar villagers, because one similar villager could be all the way on the top of the page and the other could be all the way on the bottom.
 - The buttons of the user interface, that actually don't act like a button, but as a legend.
 
-For the first point, I changed the page so that when you select a villager, it shows you only the selected villager and similair villagers (underneath the user interface):
+For the first point, I changed the page so that when you select a villager, it shows you only the selected villager and similar villagers (underneath the user interface):
 
 [[/images/visdata7.png]]
 
@@ -348,7 +350,7 @@ Now it's even more clear which villager is the "selected villager". You can de-s
 
 For the second point I made three different designs which I will each adress individually:
 
-This is a design I made on how I actually designed the hexagons. So I gave the border a pink color for gender, I placed the icon of the personality on the top border of the personality name (peppy) and I showed the species as an icon. Overall it didn't seemed very cohesive, mainly because it actually bothered me that the way I visualized these things wasn't in a similair way. It wasn't in an icon next to the text. It just seemed all over the place for me.
+This is a design I made on how I actually designed the hexagons. So I gave the border a pink color for gender, I placed the icon of the personality on the top border of the personality name (peppy) and I showed the species as an icon. Overall it didn't seemed very cohesive, mainly because it actually bothered me that the way I visualized these things wasn't in a similar way. It wasn't in an icon next to the text. It just seemed all over the place for me.
 
 [[/images/visdata7a.png]]
 
@@ -361,6 +363,8 @@ For my second design, I maade it the way that I thought my previous design was l
 [[/images/visdata7b2.png]]
 
 For my third design, I basically used me previous design and the first design together. I used the icon idea for gender and species and I used the upper border with the icon on top idea for the personality.
+
+Upon further investigation, I looked into the total similar villagers in Animal Crossing New Horizon. I used [this website](<https://animalcrossing.fandom.com/wiki/Villager_list_(New_Horizons)>) and scrolled through the whole list of similair species, personalities and gender. I found out that at most there can be 8 similar villagers in total (which is femlae rabbits with a peppy personality). This led me to the conclusion that the scroll thing of the similar villagers above the legend is actually unnecesaary, as all of the similar villagers will be shown on the page without any other villagers that have nothing to do with them. For this reason I'm removing that.
 
 [[/images/visdata7c.png]]
 

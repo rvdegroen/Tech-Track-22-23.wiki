@@ -33,7 +33,7 @@ I actually had one idea that sounded quite feasible:
 
 The example of class made me think of using Spotify, but I find it really hard to think of something creative so I just thought of something that I really need in my life as idea:
 
-1. Sometimes when I'm busy, I like to listen to music that matches my taste. Looking for the right song can take up quite some time, so it would be nice to have an application for some genre that would let me play a random song that sounds similair to the songs I like.
+1. Sometimes when I'm busy, I like to listen to music that matches my taste. Looking for the right song can take up quite some time, so it would be nice to have an application for some genre that would let me play a random song that sounds similar to the songs I like.
 
 ## Programming
 
