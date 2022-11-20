@@ -25,7 +25,7 @@ This is the moodboard I'll be using for this project:
 
 # My Hi-Fi
 
-For my Hi-Fi I used the colors from the crafting menu and gave my own twist to it.
+For my Hi-Fi I used the colors from the crafting menu from the game, which you can see in my moodboard, and gave my own twist to it.
 
 ## Hi-Fi of the main page:
 
