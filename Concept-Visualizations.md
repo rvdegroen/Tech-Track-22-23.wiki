@@ -49,6 +49,6 @@ I also explained this while making my Lo-Fi but if I have time left I'll also ad
 
 [[/images/hifi4.png]]
 
-## My Working Product
+## My Final Product
 
 [week 6]
