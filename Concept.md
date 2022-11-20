@@ -21,11 +21,17 @@ I chose to base my similarities on gender, personality and species, because the 
 
 # Storytelling | The Story Behind my Concept
 
-The "story" behind my concept is to give the user information on villagers and which villagers share the same characteristics based on gender, personality and species. I try to communicate these characteristics through different kind of visualizations, such as illustrations or icons and with a legend to provide a bit more information.
+The "story" behind my concept is to give the user information on villagers and which villagers share the same characteristics based on gender, personality and species. I try to communicate these characteristics through different kind of visualizations, such as illustrations or icons and with a legend to provide a bit more information. My goal is also to add in extra information where is needed, like a legend.
 
-- You're telling a story. Your application converts data to information and knowledge to provide the user with wisdom (DIKW pyramid).
-- You're make use of key elements, such as transitions, animations, navigation or others to provide the users in a narrative experience.
-- The goal of your application is specified for the target audience you're serving.
+I chose to use hexagons as portay of the villagers, because it looks like they would fit right next to each other if you would remove all the space around them and their name. These characters are called "villagers" inside the Animal Crossing New Horizons game and with that I wanted it to look like they're villagers of each other with that shape.
+
+[[/images/hifi1.png]]
+
+[[/images/hifi2.png]]
+
+I've tried my best to communicate what kind of personality each villagers has with illustrations displaying the "energy" of each personality. For example a peppy villager is known as a "happy" and "energetic" personality. I tried to display the energy and happiness through a rainbow. I can imagine for players who don't know that much about personalities would like an explanation so if I have time I would add that too, hoping that next time they can remember the personalities by their illustrations.
+
+[[/images/hifi4.png]]
 
 # The Audience
 
@@ -37,6 +43,6 @@ Because I chose this audience I also added "ACNH" in the title of my concept, kn
 
 # Interface
 
-Here you can find the actual interface of my final product. If you're also intrested in my Hi-Fi design, you can find that on the [concept visualizations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations) page. And if you're interested in my Lo-Fi design, you can find that on my [visualization & concept research](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Visualization-&-Concept-Research) page.
+Here you can find the actual interface of my final product. If you're also intrested in my Hi-Fi design, I also showed it when I was talking about storytelling, but you can find it also on the [concept visualizations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations) page. And if you're interested in my Lo-Fi design, you can find that on my [visualization & concept research](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Visualization-&-Concept-Research) page.
 
 [week 6: actual product]
