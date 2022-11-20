@@ -184,6 +184,8 @@ During this proces I finalized my sketch and started working on my lofi. For thi
 
 [[/images/sketch6.png]]
 
+Before going into my Lo-Fi I would like to add: yes, I'm aware of all my "similair" vs "similar" typo's in my Lo-Fi. I didn't realize this while creating my Lo-Fi and because I wrote it in one place wrong and copy-pasted the same screen alot, I kept making the same mistake. This issue will be fixed in my Hi-Fi and final product, as well as the title on the page will be different, since I still needed to think about it.
+
 ## 1. The Shape
 
 First I thought how I wanted to visualize my villagers. I tried rectangles, I tried circles, if I tried triangles, I wouldn't even have enough space to show the head of a villager and overall none of these shapes really spoke to me.
