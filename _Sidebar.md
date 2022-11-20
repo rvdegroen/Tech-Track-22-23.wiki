@@ -10,8 +10,8 @@
 
 ## Concept
 
-- [Concept](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept)
-- [Concept Visualizations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations) ❗
+- [Concept](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept) ❗ almost
+- [Concept Visualizations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations) ❗ almost
 - [Data Structure](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Data-Structure) ❗
 
 ## Technical Research
