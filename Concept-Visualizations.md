@@ -45,6 +45,10 @@ Male villager:
 
 [[/images/hifi3.png]]
 
+I also explained this while making my Lo-Fi but if I have time left I'll also add in an explanation for what the personalities mean and it would look like this:
+
+[[/images/hifi4.png]]
+
 ## My Working Product
 
 [week 6]

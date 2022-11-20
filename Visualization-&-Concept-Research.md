@@ -374,6 +374,10 @@ Upon further investigation, I looked into the total similar villagers in Animal 
 
 These two final changes is what sort of finalized my Lo-Fi design.
 
+If I have time left I'll also add in an explanation for what the personalities mean and it would look like this:
+
+[[/images/hifi4.png]]
+
 ### 4 Filter villagers by the first letter in their name
 
 I wanted to implement this, since I wanted to sort the villagers by alphabet, so it might be easier to find a certain villager for the user, but I'm not sure if I WILL implement this. Anyways, this how it would have looked like:
