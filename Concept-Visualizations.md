@@ -39,7 +39,7 @@ The reason why I'm showing you what it looks like when you have a female and mal
 
 Female villager:
 
-[[/images/hifi2.png]]
+[[/images/hifi2.pn]]
 
 Male villager:
 
