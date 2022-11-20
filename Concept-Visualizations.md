@@ -25,7 +25,25 @@ This is the moodboard I'll be using for this project:
 
 # My Hi-Fi
 
-[week 4]
+For my Hi-Fi I used the colors from the crafting menu and gave my own twist to it.
+
+## Hi-Fi of the main page:
+
+As you can see I added a search bar in it. I'm not sure if I'll have time to implement it so that's the very last thing I'll be working on (if I have time left) and if not then you won't see it back in my final working product.
+
+[[/images/hifi1.png]]
+
+## Hi-Fi of a Selected Villager
+
+The reason why I'm showing you what it looks like when you have a female and male villager selected, is because there is a difference of the "active" color in the design to tell you just from the portrait alone that it's a female (pink) or male (blue).
+
+Female villager:
+
+[[/images/hifi2.png]]
+
+Male villager:
+
+[[/images/hifi3.png]]
 
 ## My Working Product
 
