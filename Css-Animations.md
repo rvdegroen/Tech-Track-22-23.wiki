@@ -19,7 +19,7 @@ This page is all about Css and to be more specific: animating in Css. Everything
 
 This section is a documentation of this [video](https://www.youtube.com/watch?v=34zcWFLCDIc) about Css "snap scrolling or "snap scroll points" by Adam Argyle.
 
-I didn't watch the whole video, because I really didn't like the presentation. It was really difficult for me to follow. I constantly had to pause. I kept looking things up that I didn't understand and greatly surpassed the lenght of the video by looking things up on my own, realizing that this video will probably take me HOURS (I'm not even kidding) for me to complete watching it and taking useful notes (I like to be thorough and this is a complete hell for me).
+I didn't watch the whole video, because I really didn't like the presentation. It was really difficult for me to follow. I constantly had to pause. I kept looking things up that I didn't understand and greatly surpassed the lenght of the video by looking things up on my own, realizing that this video will probably take me HOURS (I'm not even kidding) for me to complete watching it and taking useful notes (I like to be thorough and this is a complete hell for me). Maybe I'll watch it one day when I'm less thorough about my notes (he also talks really quick, what doesn't help).
 
 ## What is Scroll Snap?
 
