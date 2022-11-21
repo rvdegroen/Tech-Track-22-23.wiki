@@ -36,4 +36,4 @@ API stand voor "Application Programming Interfaces". In a Udemy course, and API 
 
 ## What is a RESTful API?
 
-On [this website](https://www.redhat.com/en/topics/api/what-is-a-rest-api#:~:text=A%20REST%20API%20(also%20known,by%20computer%20scientist%20Roy%20Fielding) a RESTful API gets explained as "one that conforms to the constraints of REST architectural style and allows for interaction with RESTful web services". This means that when a client makes a request via a RESTful API, the information that gets delivered is in one of the several formats via HTTP:JSON, HTML, XLT, PYTHON, PHP or as plain text.
+On https://www.redhat.com/en/topics/api/what-is-a-rest-api#:~:text=A%20REST%20API%20(also%20known,by%20computer%20scientist%20Roy%20Fielding a RESTful API gets explained as "one that conforms to the constraints of REST architectural style and allows for interaction with RESTful web services". This means that when a client makes a request via a RESTful API, the information that gets delivered is in one of the several formats via HTTP:JSON, HTML, XLT, PYTHON, PHP or as plain text.
