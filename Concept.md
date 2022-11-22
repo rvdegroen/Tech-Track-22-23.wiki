@@ -41,6 +41,27 @@ Trust me, I know how disappointing it is to tell a villager to move onto your is
 
 Because I chose this audience I also added "ACNH" in the title of my concept, knowing that most people who play this game know what that means (it's just a shorter version for Animal Crossing New Horizons).
 
+# Requirements List
+
+For this project I made a requirements list in "almost" a MoSCoW format. I did this, so that I knew what kind of functions my project needed to exist out of and which functions in my project I needed to work first on (higher priority).
+
+Must | I NEED this in my application:
+
+- I want the user to see an overview of all villagers from the ACNH game.
+- I want the user to be able to select a villager and see similair villagers with the same characteristics (gender, personality & species).
+- I want the user to get help when that is needed (legend, question mark buttons).
+
+Should | I SHOULD have this in my application:
+
+- I want the user to be able to search for a specific villager by name.
+- I want the user to be able to filter villagers by certain characteristics (gender, personality & species).
+
+# User Flow
+
+I made a user flow, so it's clear how the flow of the user looks like through my application. Since you can either choose male or female, I left both screens in, but they're essentially at the "same level" if that makes sense. This is made with my [Hi-Fi design](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations).
+
+[[/images/userpng.png]]
+
 # Interface
 
 Here you can find the actual interface of my final product. If you're also intrested in my Hi-Fi design, I also showed it when I was talking about storytelling, but you can find it also on the [concept visualizations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations) page. And if you're interested in my Lo-Fi design, you can find that on my [visualization & concept research](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Visualization-&-Concept-Research) page.

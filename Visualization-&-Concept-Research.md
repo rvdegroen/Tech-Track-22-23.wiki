@@ -249,7 +249,7 @@ To give you a reminder of what I initially had sketched out and additional thing
 1. I wanted to show the gender, species and personality in or around the border of each villager's portrait
 2. I wanted to put all of this information of the villager on top of the page as well, almost acting like some "legend" of the visualization
 3. I wanted to connect similar villagers by the same personality, gender and species (all three things need to be the same)
-4. I want to be able to filter villagers by the first letter in their name
+4. I want to be able to filter villagers (not too specific for now)
 
 [[/images/sketch6.png]]
 
@@ -366,7 +366,7 @@ For my second design, I maade it the way that I thought my previous design was l
 
 For my third design, I basically used me previous design and the first design together. I used the icon idea for gender and species and I used the upper border with the icon on top idea for the personality.
 
-Upon further investigation, I looked into the total similar villagers in Animal Crossing New Horizon. I used [this website](<https://animalcrossing.fandom.com/wiki/Villager_list_(New_Horizons)>) and scrolled through the whole list of similair species, personalities and gender. I found out that at most there can be 8 similar villagers in total (which is femlae rabbits with a peppy personality). This led me to the conclusion that the scroll thing of the similar villagers above the legend is actually unnecesaary, as all of the similar villagers will be shown on the page without any other villagers that have nothing to do with them. For this reason I'm removing that.
+Upon further investigation, I looked into the total similar villagers in Animal Crossing New Horizon. I used [this website](<https://animalcrossing.fandom.com/wiki/Villager_list_(New_Horizons)>) and scrolled through the whole list of similair species, personalities and gender. I found out that at most there can be 8 similar villagers in total (which is female rabbits with a peppy personality). This led me to the conclusion that the scroll thing of the similar villagers above the legend is actually unnecessary, as all of the similar villagers will be shown on the page without any other villagers that have nothing to do with them. For this reason I'm removing that menu and I'll be adding changes in the design in my [Hi-Fi](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations).
 
 [[/images/visdata7c.png]]
 
@@ -378,9 +378,13 @@ If I have time left I'll also add in an explanation for what the personalities m
 
 [[/images/hifi4.png]]
 
-### 4 Filter villagers by the first letter in their name
+### 4 Filter Villagers
 
-I wanted to implement this, since I wanted to sort the villagers by alphabet, so it might be easier to find a certain villager for the user, but I'm not sure if I WILL implement this. Anyways, this how it would have looked like:
+During my whole process (for my Lo-Fi as well as my Hi-Fi), I actually thought of different ways to filter my villagers on the page, so it would be easier for users to scroll through all of the villagers.
+
+1. Sort villagers by alphabet
+
+One of my first ideas was to sort villagers by alphabet, which would've looked like this:
 
 First you have a button you can click on.
 
@@ -394,4 +398,26 @@ You have "A" selected to filter on and it scrolls you automatically to the villa
 
 [[/images/visdata6b.png]]
 
-I'm not entirely sure if I will implement this due to it being an additional improvement for the user experience, but perhaps not my grade.
+I actually didn't quite like this idea as soon as I started making the visuals. I realized that instead of filtering by letter, it might just be easier or it would make more sense to add in a search bar, so that users can search for a certain villager instead.
+
+2. Adding a search bar
+
+During my Lo-Fi process, I wasn't really thinking of adding this in, because I wasn't sure of how difficult it was going to be to make a search bar, however during my [Hi-Fi](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations) process, I just felt like "just because it might not work out, I don't want to leave this idea out". So for the search bar, my idea was also to add in some auto-completion.
+
+[[/images/filtering.png]]
+
+I liked the idea of adding a search bar with auto-completion in, however it still didn't feel "complete", because I didn't add in any filters.
+
+3. Adding a search bar with a filter
+
+For my final idea, I decided that I also wanted to add filters on top of the search bar. My idea was to filter on a villager's characteristics, such as gender, personality and species, because that's also the data I use to show similair villagers. I thought the search bar would look good next to the filters, until I tried it out:
+
+[[/images/filtering2.png]]
+
+I seriously didn't like the white color with the brown for the filters as well as for the name of the villagers. It looked out of balance for me, so I changed the color the a green color (because this color is very animal crossing and is also used in several ui designs):
+
+[[/images/filtering3.png]]
+
+This image above is the final look of what I'll be going for, but I also made another design, just to see which one I would like more. I ended up liking the above more, because I feel like the design below just takes up a little bit too much space in my opinion.
+
+[[/images/filtering4.png]]
