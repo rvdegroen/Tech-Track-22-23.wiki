@@ -272,6 +272,14 @@ This image above is the final look of what I'll be going for, but I also made an
 
 [[/images/filtering4.png]]
 
+### D3 visualization
+
+During week 5 of this project I came to the realization that I actually don't really have something that I can create with 3d.js, so I immdediately started sketching again on how to incorportate some other visualization into my project that I could make with 3d.js and I chose this sketch:
+
+[[/images/online8.png]]
+
+This basically a second way to view all the villager but more from a graph perspective. I didn't have so much time so I left my sketch as my Lo-Fi for this screen. I'm aware that this is not a clear sketch of my tree chart, but it will make more sense in my Hi-Fi.
+
 # My Hi-Fi
 
 For my Hi-Fi I mainly used my moodboard for inspiration and chose the colors that are also displayed on there. While making my Hi-Fi I made a few different alterations to my design that I will talk about in this section.
@@ -339,6 +347,12 @@ When I have time left, I also want add some sort of explanation for what some th
 [[/images/question.png]]
 
 If you would hover over the legend, you see question marks show up. If you click on one them, it will give you some sort of explanation about it. I would have to hand-write these explanations myself though, as this is of course not included in the API.
+
+## Tree Chart
+
+This is the very last thing I added in my design, because I realized in week 5 that my design was lacking something I could make in d3.js. Like I explained in my Lo-Fi, it's just a different way to view all villagers. Since the tree chart could be too small, I also added a zoom in and out button on the left.
+
+[[/images/hifi5.png]]
 
 # User flow
 

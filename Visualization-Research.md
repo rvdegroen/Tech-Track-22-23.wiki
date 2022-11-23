@@ -6,7 +6,7 @@
 - [My Own Visualizations](#my-own-visualizations)
 - [From Sketch to Lo-Fi](#from-sketch-to-lo-fi)
 
-# What to Expect on This Page
+# What to expect on this page
 
 I wanted to do the visualization research after I knew what [my idea](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Ideas) was gonna be, so I knew what I was gonna look for inspiration-wise.
 
@@ -14,7 +14,7 @@ My [chosen idea](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Ideas) is: t
 
 On this page, I'll be talking about my inspirations, I'll be showing you sketches for a concept and finally I'll also be showing you a Lo-Fi for my concept, due to it being such a long and detailed (design) research process.
 
-# Inspiration Projects
+# Inspiration projects
 
 While looking for a dataset, I stumbled upon this Animal Crossing New Horizons API: https://github.com/alexislours/ACNHAPI, there is a section that says "Projects using this data". I looked at all the links and I found the following links most interesting:
 
@@ -50,7 +50,7 @@ While looking for a dataset, I stumbled upon this Animal Crossing New Horizons A
      [[/images/travelguide7.png]]
      [[/images/travelguide8.png]]
 
-# Data Visualization Inspirations
+# Data visualization inspirations
 
 I also went to look for different inspiration that just shows data.
 
@@ -98,11 +98,11 @@ I also went to look for different inspiration that just shows data.
 
    [[/images/online7.png]]
 
-# My Own Visualizations
+# My own visualizations
 
 I made different "sketches" in Figma. I used the inspiration from above to do this. To make my sketches, I first needed to know what information I am going to use.
 
-## Getting To Know My Data
+## Getting to know my data
 
 My [chosen idea](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Ideas) is to create an application with information about all villagers in the Animal Crossing New Horizons game. I read the documentation of the [acnh API](https://acnhapi.com/) and used to code to fetch the information of one villager with the following line:
 
@@ -122,25 +122,25 @@ This logged the following, which is also the information I'll be mainly working 
 
 Here you can see different "sketches" I made. I like to work in Figma, because it's easy and quick and sometimes I just like to draw (preferably digitally), depending on what mood I'm in.
 
-### Sketch 1 | Table Idea
+### Sketch 1 | Table idea
 
 First I made something in Figma. My first thought was to display all villagers in a table which you can sort by personality, but this alone was not enough. I didn't really know what and how to add something to it except for maybe adding some detail page, but I also struggled with that idea and stopped there for this "sketch".
 
 [[/images/sketch1.png]]
 
-### Sketch 2 | Table Idea with Favourites and More Details
+### Sketch 2 | Table idea with favourites and more details
 
 My second sketch is basically a "sequel" of my first sketch, because I added details and made it a bit more "finished" looking by adding images of Animal Crossing characters. I thought maybe I could make a favourite page and display statistics of each villager in there, but I didn't really like what I did with the colors. For male villagers I chose the color scheme in blue and purple tints. For female villagers I chose pink/red/orange tints. Something just didn't felt right with how everything looked. It looked a bit messy for me because of all the colors. I also wasn't very happy with how I envisioned the whole thing so I just continued with sketching.
 
 [[/images/sketch2.png]]
 
-### Sketch 3 | Different Iterations for Sketch 1 and 2
+### Sketch 3 | Different iterations for sketch 1 and 2
 
 I wasn't happy with my first 2 sketches so I thought on how to implement a pie chart in a way that looks even the tiniest bit creative (I know it's still a regular pie chart). I also was thinking of a different way to display the villagers. Perhaps the background color of sketch 2 was too overpowering, so I tried a gradient, but I still didn't quite like the look of it. It just didn't "scream" Animcal Crossing.
 
 [[/images/sketch3.png]]
 
-### Sketch 4 | All Villagers Compact
+### Sketch 4 | All villagers shown but compact
 
 During this sketch I also made the previous moodboard, to get rid of the feeling that nothing would look enough "Animal Crossing". For this sketch I went for a different approacht. I figured this whole table thing maybe isn't working for me and so I thought of the idea of just having all villagers float around. The user can sort by gender, which will change the background color, and either click on a villager or click on the personality. The square will then rotate the chosen personality or the personality of the villager at top and light up the villagers. Also note that female and male have different personalities.
 
@@ -158,13 +158,13 @@ This is supposed to show how it would look like when the user has female and nor
 
 [[/images/sketch4b.png]]
 
-### Sketch 5 | Villagers Sorted by Color and Icons
+### Sketch 5 | Villagers sorted by color and icons
 
 At this point I was a bit tired of Figma, because I felt like I couldn't really think of anything, so I decided to just draw away with a pen on my laptop. I drew the screen and it would show some text on top of the page of what the user needs to do, for example "Click on a villager". Whenever the user clicks on a villager it will basically show by background color, if they're male or female and with an icon in front of their image it would show what species the villager is. The villagers with the same gender and species would be highlighted.
 
 [[/images/sketch5.png]]
 
-### Sketch 6 | Villagers Sorted by Color and Icons 2
+### Sketch 6 | Villagers sorted by color and icons 2
 
 I liked sketch 5 and wanted to draw this sketch a bit differently, so that's where this sketch comes into place. To make it a bit easier to read I made a list of what I wanted to implement:
 
