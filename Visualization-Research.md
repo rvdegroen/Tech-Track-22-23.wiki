@@ -177,3 +177,15 @@ I liked sketch 5 and wanted to draw this sketch a bit differently, so that's whe
 [[/images/sketch6.png]]
 
 6. When you hover over a villager it will then show the name, but maybe I'll put it underneath, since it might be confusing for the user but I'm not sure about that yet. I also wanted to add a list on the side, so you can scroll each villager by name (unless I'd add the names of the villagers underneath, then it might be unnecessary). Aditionally I want to add that when you click on a villager, you will see an overlay with details about the villager and "similar villagers".
+
+### Sketch 7 | Visualization for d3.js
+
+I made this sketch very late (in week 5 to be more precise), because I had my concept ready, but I realized I didn't really have something to create in d3.js and this is when I realized that my design was lacking something. So while looking up more inspirations, I made these sketches so I could continue working on my project, without feeling like I was missing something. I made this sketch with https://excalidraw.com/.
+
+For this first sketch, I thought that maybe I could use one of my previous ideas to display a villager in a hexagon grid and with a tool-tip it would show their name.
+
+[[/images/sketch7.png]]
+
+For this second sketch, I thought that I could make a tree graph to show all villagers. You would get to see this if you would click on the different view button.
+
+[[/images/sketch8.png]]
