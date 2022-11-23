@@ -21,7 +21,7 @@ The workflow within the company is:
 2. Design
 3. Tech - creating the desing
 
-# The Work Process for a Project
+# The work process for a project
 
 1. Information Analysis - to understand the data
 2. structuring - make connections for each data (this will also decide on what you will communicate in your data visualization)
@@ -29,7 +29,7 @@ The workflow within the company is:
 4. Visual Design - Typography
 5. Development - Develop the project
 
-# What to Look Out for
+# What to look out for
 
 Wimer also mentioned a few things to look out for during your project.
 
@@ -37,15 +37,15 @@ Wimer also mentioned a few things to look out for during your project.
 
 WCAG stands for the guidelines you need to work with when creating certain projects especially when you're making something for rijksoverheid. It's all about controls and colors.
 
-## Look What is Available
+## Look what is available
 
 There were more hours needed and was expected (NIH), because they wanted to create things themselves. It's useful to look at things that already exists though.
 
-## Don't Lose Sight of your Goal
+## Don't lose sight of your soal
 
 If you go to deep then you might lose the goal of your project and you need to be careful of that(YAK).
 
-# Programs they use for Development
+# Programs they use for development
 
 1. Next.js
 
@@ -67,11 +67,11 @@ If you go to deep then you might lose the goal of your project and you need to b
 4. Responsive Pics
    - They work with responive pics when working with a lot of images.
 
-# Planbureau voor de leefomgeving: Nature-base Solutions
+# Planbureau voor de leefomgeving: Nature-base solutions
 
 One project Wimer worked on was with a project with planbureau van de leefomgeving. They make scenario's to better the environment.
 
-## Example: Process of this Project
+## Example: process of this project
 
 1. Intake
 
