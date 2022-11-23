@@ -80,6 +80,24 @@ I also went to look for different inspiration that just shows data.
 
    [[/images/online4.png]]
 
+   5. https://observablehq.com/@d3/mobile-patent-suits
+
+   - I liked this visualization because I could imagine villagers being connected with each other. It looks bouncy and you can click on the data points and move them around. I just think that's so cool.
+
+   [[/images/online5.png]]
+
+   6. https://observablehq.com/@d3/force-directed-graph
+
+   - Instead of the visualization above at 5., I also like this one, because it just would probably make more sense to make relations with other villagers. It's just that no data except colors and dots are shown, which I would have to change if I were going to use this as an example for inspiration.
+
+   [[/images/online6.png]]
+
+   7. https://observablehq.com/@d3/radial-tree
+
+   - I also like this radial tree, because I'm thinking that I could show all villagers in this and then show what similairities they share.
+
+   [[/images/online7.png]]
+
 # My Own Visualizations
 
 I made different "sketches" in Figma. I used the inspiration from above to do this. To make my sketches, I first needed to know what information I am going to use.
