@@ -23,11 +23,11 @@ I chose to base my similarities on gender, personality and species, because the 
 
 The "story" behind my concept is to give the user information on villagers and which villagers share the same characteristics based on gender, personality and species. I try to communicate these characteristics through different kind of visualizations, such as illustrations or icons and with a legend to provide a bit more information. My goal is also to add in extra information where is needed, like a legend.
 
+[[/images/hifi3.png]]
+
 I chose to use hexagons as portay of the villagers, because it looks like they would fit right next to each other if you would remove all the space around them and their name. These characters are called "villagers" inside the Animal Crossing New Horizons game and with that I wanted it to look like they're villagers of each other with that shape.
 
-[[/images/hifi1.png]]
-
-[[/images/hifi2.png]]
+[[/images/filtering4.png]]
 
 I've tried my best to communicate what kind of personality each villagers has with illustrations displaying the "energy" of each personality. For example a peppy villager is known as a "happy" and "energetic" personality. I tried to display the energy and happiness through a rainbow. I can imagine for players who don't know that much about personalities would like an explanation so if I have time I would add that too, hoping that next time they can remember the personalities by their illustrations.
 
