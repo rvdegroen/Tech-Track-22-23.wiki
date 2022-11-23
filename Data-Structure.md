@@ -5,11 +5,11 @@
 - [](#)
 - [](#)
 
-# About Data Structure
+# About data structure
 
 On this page I'll be going more into detail on how I worked with the code in my project.
 
-# What Data am I working with?
+# What data am I working with?
 
 I mentioned this a few times in my wiki, but here is to give you a reminded of what data I'm working with on this project:
 I'm using a [Animal Crossing RESTful API for "critters, fossils, art, music, furniture and villagers](https://acnhapi.com/). On the page "[Javascript Notes](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Javascript-Notes)" I explain what the difference is between an API and a RESTful API. I'll be only using the data of the villagers and I'll be using [their documentation](https://acnhapi.com/doc) as a guide on knowing how to fetch their data.
@@ -29,7 +29,7 @@ fetch("https://acnhapi.com/v1a/villagers/")
 
 This printed every villager in the console, which gave me the conclusion that my code was working and I could continue with this project.
 
-# Transforming the Data
+# Transforming the data
 
 [something about not being able to use fetch in the global scope, so i need to put it in an async function (because the data could load slow and it could result in an error)]
 [week 4]

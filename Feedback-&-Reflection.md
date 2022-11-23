@@ -5,7 +5,7 @@
 - [](#)
 - [](#)
 
-# About this Page
+# About this page
 
 This page is purely for the process. If you're interested about the feedback I received and my final relection of this project then do not hesitate to read all of this.
 
@@ -16,6 +16,6 @@ During our 5th week of this project, I received some feedback from the teachers 
 - Feedback 1
 - Feedback 2
 
-# Final Reflection
+# Final reflection
 
 Looking back, there are several things I wish I had done differently:

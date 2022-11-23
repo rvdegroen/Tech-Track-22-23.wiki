@@ -13,11 +13,11 @@ Roos Verkade is software developer from NOSop3. NOSop3 is a broadcasting organis
 
 They are an orginastion for the youth and they make news that is easy to understand for those who watch or listen to them. They have a podcast and they are on instagram.
 
-# What is an Interactive?
+# What is an interactive?
 
 It is to explain the news to people in an easy way with some interaction from the user.
 
-# How do People Look at you Visalization?
+# How do people look at you visalization?
 
 She said several interesting things such as:
 
@@ -33,14 +33,14 @@ Think about what your central question is going to be and keep this small, becau
 
 If you know what the central question is: what do I want to communicte? Then you know how to display this visualization.
 
-## Roos Verkade Projects Central Questions
+## Roos Verkade projects central questions
 
 1. Flitser - How do you keep up a flitser company because they have more loss
 2. Schiphol - How long are the rows
 3. Internjet - What sees a russian on their smartphone
 4. James Webb = How deep do we zoom into with the James Webb telescope?
 
-# Interactive Complexity
+# Interactive complexity
 
 There are different form of interactive complexity.
 
@@ -54,7 +54,7 @@ Once you know what you want to communicate, you know how you would want to user 
 
 After you know what kind of interactivity you want, you know what visualization to show. You can use bar charts, graphs, pie charts etc.
 
-## Flitser Project Visualization
+## Flitser project visualization
 
 Flitser is an interactive about flitser delivery. The most important thing about flitser is that they show at the end of the website what the company loses in money to you in a receipt form
 

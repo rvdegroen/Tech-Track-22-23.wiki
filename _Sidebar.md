@@ -6,7 +6,7 @@
 
 - [Dataset Research](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Dataset-Research) ✔
 - [Ideas](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Ideas) ✔
-- [Visualization & Concept Research](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Visualization-&-Concept-Research) ✔
+- [Visualization Research](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Visualization-Research) ✔
 
 ## Concept
 

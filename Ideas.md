@@ -3,7 +3,7 @@
 - [My Ideas](#My-Ideas)
 - [Chosen Idea](#Chosen-Idea)
 
-# My Ideas Divided in Different Topics
+# My ideas divided in different topics
 
 While looking for data in my [dataset research](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Dataset-Research), I got a lot of different ideas. I didn't have ideas for each and every topic of my [dataset research](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Dataset-Research), so I didn't include all of them into my ideas. Because I got a lot of inspiration from my [dataset research](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Dataset-Research) topics alone, I divided my ideas into those topics here below, with all ideas being relevant to each topic:
 
@@ -23,7 +23,7 @@ When I was looking for an FFXIV dataset, I thought of various ideas:
 10. An application almost like a character creation in which you can put on clothing and see where you can find these pieces of clothing within the game or how you can acquire them. This idea doesn't seems feasible at all, because it would involve alot of (possible) 3D work.
 11. Create a swarm of NPC eyes (and their color). When you hover with your mouse over them, the eyes will move. This idea didn't seemed to excite me, but it seemed feasible enough for this project.
 
-## Anime Series
+## Anime series
 
 I actually had one idea that sounded quite feasible:
 
@@ -41,7 +41,7 @@ Last year, while I was doing "Blok Tech", I realized that I look for popular npm
 
 1. An application in which you can choose for example that you want to work with a templating engine and it will show you the most popular one based on weekly downloads (if this information is available).
 
-## Height of Buildings
+## Height of buildings
 
 I saw [a very cool website](http://manpopex.us/) and I was immediately sold by this idea. I really wanted to use this as my inspiration and thought of the following idea:
 
@@ -51,7 +51,7 @@ Initially I thought this was a really cool idea and was immediately intrigued by
 
 I realized only after that maybe I would need to calculate alot and overall the idea didn't seemed to excite me that much anymore. It also didn't help that I only got more confused if I also should include smaller buildings or not or if a world map was too much. All these questions stressed me out too much and made me realize I need I'm probably better off with a different idea.
 
-## Moon Data
+## Moon data
 
 I really wanted to do something with a datavisualization of moon phases, because I had seen it before and wanted to create something cool myself. Without first being able to find a dataset that was free, I started sketching the following in Figma:
 
@@ -74,6 +74,6 @@ I saw [this website](https://critterpedia-plus.mutoo.im/#/discovery/insects) tha
 3. Create an application in which you can find information about villagers, their likes, dislikes, their character and everything that's all available as information within the API.
 4. Create an application with information about all villagers in the game.
 
-# Chosen Idea
+# Chosen idea
 
 My final idea that I'm choosing is to create an application with information about all villagers in the Animal Crossing New Horizons game. I chose this idea, because I think I have all information I need from the API. I also really like Animal Crossing, so I'm super excited to start this project.

@@ -94,3 +94,7 @@ As homework we had to watch a [video](https://www.youtube.com/watch?v=34zcWFLCDI
 ## Researched a Bit About GSAP
 
 I looked a bit into GSAP and how to install it. I thought it was actually really interesting. I don't know if I NEED to use it in my project, but I might will! Sounds like pretty cool stuff. I wrote all about it on my [GSAP](https://github.com/rvdegroen/Tech-Track-22-23/wiki/GSAP) page.
+
+# Week 5
+
+I changed the order of my wiki during this week. So some things I wrote above are outdated on where you can find certain things, such as my Lo-Fi and my Hi-Fi: you can find them both underneath [Concept Visualizations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations).

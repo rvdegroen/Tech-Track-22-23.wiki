@@ -5,9 +5,17 @@
 - [](#)
 - [](#)
 
-# About This Page
+# About this page
 
 During every project I learn new things and sometimes I want to keep track of these things. To do that I try to keep my notes in one place. I will be writing here about the things regarding Javascript that I might want to look back on.
+
+# What is an API?
+
+API stand voor "Application Programming Interfaces". In a Udemy course, and API gets described as "a set of commands, functions, protocols and objects that programmers can use to create software or interact with and external system". It's basically a piece of code that someone else wrote which you can use, so that you save time as a developer.
+
+## What is a RESTful API?
+
+On https://www.redhat.com/en/topics/api/what-is-a-rest-api#:~:text=A%20REST%20API%20(also%20known,by%20computer%20scientist%20Roy%20Fielding a RESTful API gets explained as "one that conforms to the constraints of REST architectural style and allows for interaction with RESTful web services". This means that when a client makes a request via a RESTful API, the information that gets delivered is in one of the several formats via HTTP:JSON, HTML, XLT, PYTHON, PHP or as plain text.
 
 # Fetch()
 
@@ -29,11 +37,3 @@ These are the steps to use fetch():
    - Grab data the data that's in the body of the response
 
 Source: https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch#:~:text=The%20Fetch%20API%20provides%20a,resources%20asynchronously%20across%20the%20network.
-
-# What is an API?
-
-API stand voor "Application Programming Interfaces". In a Udemy course, and API gets described as "a set of commands, functions, protocols and objects that programmers can use to create software or interact with and external system". It's basically a piece of code that someone else wrote which you can use, so that you save time as a developer.
-
-## What is a RESTful API?
-
-On https://www.redhat.com/en/topics/api/what-is-a-rest-api#:~:text=A%20REST%20API%20(also%20known,by%20computer%20scientist%20Roy%20Fielding a RESTful API gets explained as "one that conforms to the constraints of REST architectural style and allows for interaction with RESTful web services". This means that when a client makes a request via a RESTful API, the information that gets delivered is in one of the several formats via HTTP:JSON, HTML, XLT, PYTHON, PHP or as plain text.

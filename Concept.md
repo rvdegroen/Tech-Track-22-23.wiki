@@ -5,21 +5,21 @@
 - [](#)
 - [](#)
 
-# My Concept: Similar Villagers for ACNH
+# My concept: similar villagers for ACNH
 
 My concept is called "Similar Villagers for ACNH". It's all about finding similarities in villagers based on gender, personalities and species.
 
-# Why this Concept?
+# Why this concept?
 
 I chose this concept because I have never seen a website or application that shows similair villagers based on gender, personalities and species. Often when I play Animal Crossing New Horizons myself, I would like to meet certain villagers with certain characteristics. For example I really like cats and elephants. I also really like peppy (energetic) or uchi (previously known as sisterly and are very caring towards the player) villagers, however I don't always remember the personality of a villager and often I do get curious if there are other villagers "out there" that are like my favourite villager.
 
 Another reason why I chose this concept is because sometimes you get a choice of who comes to live on your island. I don't always remember someone's personality but I do remember alot of other villagers and how they treat me in inside the game. Personally I really like cats and elephants because they looks so cute in my opinion and usually I do want to have one of them living on my island just because of their appearance, but sometimes I get disappointed with their personality, so this application would be really handy for that.
 
-# Why Choosing Certain Characteristics?
+# Why choosing certain characteristics?
 
 I chose to base my similarities on gender, personality and species, because the gender of each personality is actually always the same. This is because for each gender there are different personalities, so I thought to base similarities on gender and personality alone isn't enough. A big part of a villager is of course how they look like, so I thought it would be fun to add species also as a similarity characteristic with the idea that If a villager looks the same as other villagers that they have that in common.
 
-# Storytelling | The Story Behind my Concept
+# Storytelling | the story behind my concept
 
 The "story" behind my concept is to give the user information on villagers and which villagers share the same characteristics based on gender, personality and species. I try to communicate these characteristics through different kind of visualizations, such as illustrations or icons and with a legend to provide a bit more information. My goal is also to add in extra information where is needed, like a legend.
 
@@ -33,7 +33,7 @@ I've tried my best to communicate what kind of personality each villagers has wi
 
 [[/images/hifi4.png]]
 
-# The Audience
+# The audience
 
 You might be asking yourself, what is the audience of this product? Well, that's pretty simple. The audience is anyone who plays Animal Crossing New Horizons and wants to know about similarities in villagers. Think about similarity in personality, species and gender. The goal for each user could be different. Maybe you're just curious or maybe you want to save a spot on your island for a similar villager who you love.
 
@@ -41,7 +41,7 @@ Trust me, I know how disappointing it is to tell a villager to move onto your is
 
 Because I chose this audience I also added "ACNH" in the title of my concept, knowing that most people who play this game know what that means (it's just a shorter version for Animal Crossing New Horizons).
 
-# Requirements List
+# Requirements list
 
 For this project I made a requirements list in "almost" a MoSCoW format. I did this, so that I knew what kind of functions my project needed to exist out of and which functions in my project I needed to work first on (higher priority).
 
@@ -56,7 +56,7 @@ Should | I SHOULD have this in my application:
 - I want the user to be able to search for a specific villager by name.
 - I want the user to be able to filter villagers by certain characteristics (gender, personality & species).
 
-# User Flow
+# User flow
 
 I made a user flow, so it's clear how the flow of the user looks like through my application. Since you can either choose male or female, I left both screens in, but they're essentially at the "same level" if that makes sense. This is made with my [Hi-Fi design](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations).
 
@@ -64,6 +64,6 @@ I made a user flow, so it's clear how the flow of the user looks like through my
 
 # Interface
 
-Here you can find the actual interface of my final product. If you're also intrested in my Hi-Fi design, I also showed it when I was talking about storytelling, but you can find it also on the [concept visualizations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations) page. And if you're interested in my Lo-Fi design, you can find that on my [visualization & concept research](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Visualization-&-Concept-Research) page.
+Here you can find screenshots of my final product. On the page [Concept Visualizations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations) you can find my Lo-Fi, my Hi-Fi as well as the same screenshots of my final product here underneath (since they also belong there as concept visualizations).
 
 [week 6: actual product]

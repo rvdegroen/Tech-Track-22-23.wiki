@@ -5,31 +5,31 @@
 - [](#)
 - [](#)
 
-# About this Page
+# About this page
 
 This page is all about Css and to be more specific: animating in Css. Everything I have seen or watched or looked up that has something to do with Css animations.
 
-# How do we Animate in CSS?
+# How do we animate in css?
 
 ## Transitions
 
 ## Keyframes
 
-# Scroll Snap
+# Scroll snap
 
 This section is a documentation of this [video](https://www.youtube.com/watch?v=34zcWFLCDIc) about Css "snap scrolling or "snap scroll points" by Adam Argyle.
 
 I didn't watch the whole video, because I really didn't like the presentation. It was really difficult for me to follow. I constantly had to pause. I kept looking things up that I didn't understand and greatly surpassed the lenght of the video by looking things up on my own, realizing that this video will probably take me HOURS (I'm not even kidding) for me to complete watching it and taking useful notes (I like to be thorough and this is a complete hell for me). Maybe I'll watch it one day when I'm less thorough about my notes (he also talks really quick, what doesn't help).
 
-## What is Scroll Snap?
+## What is scroll snap?
 
 Scroll snap is all about creating points on a page that you can snap on if you scroll. This effect is mostly created with Css.
 
-## Glossary or Terminology
+## Glossary or terminology
 
 Adam will use certain words and to understand what the they mean, I included his glossary list:
 
-**Root Scroller**
+**Root scroller**
 Top most scroller. Typically the `HTML` tag.
 
 **Implicit scroller**
@@ -41,7 +41,7 @@ The viewport frame of a scroller.
 **Scroll axis**
 A 2D coordinates system to translate along.
 
-## How to Use Snap Scrolling?
+## How to use snap scrolling?
 
 Snap scrolling means that whenever you scroll and it's about halway into a topic or into the page, the page will automatically scroll further to have a certain section in view. So in this video it's explained on how to do this. Sidenote: everything is made in CSS.
 
@@ -70,7 +70,7 @@ overflow: auto;
 
 There are different types of scrolling you can achieve by using the `overflow` property. Here below you can read about how to achieve these different types of scrolling by using the `overflow` property.
 
-### Horizontal Scroll
+### Horizontal scroll
 
 We can have a horizontal scroll and change it's direction.
 
@@ -87,7 +87,7 @@ We can have a horizontal scroll and change it's direction.
 }
 ```
 
-### Vertical Scroll
+### Vertical scroll
 
 We can also have a vertical scroll and change the position of the scroll bar.
 
@@ -105,7 +105,7 @@ We can also have a vertical scroll and change the position of the scroll bar.
 
 ```
 
-### Scrolling Horizontally and Vertically
+### Scrolling horizontally and vertically
 
 You can also scroll both horizontally as well as vertically.
 
@@ -120,7 +120,7 @@ You can also scroll both horizontally as well as vertically.
 }
 ```
 
-### Logical Axis Scroll
+### Logical axis scroll
 
 You can have a logical scroll on block elements.
 

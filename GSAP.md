@@ -26,7 +26,7 @@ On the website of GSAP they aexplain that GSAP is:
 
 I'll be using GSAP for this project to animate things like SVG's.
 
-# How do we Use GSAP?
+# How do we use GSAP?
 
 On this [page](https://greensock.com/docs/) you can find the whole documentation and on this [page](https://greensock.com/get-started/) you can find the whole guide on how to get started with GSAP. I also wrote here my own guide on how to get started with GSAP:
 
@@ -55,6 +55,6 @@ gsap.registerPlugin(DrawSVGPlugin);
 // import { gsap, DrawSVGPlugin } from "../gsap.js"
 ```
 
-# GSAP in my Project
+# GSAP in my project
 
 Source: https://greensock.com/gsap/, https://greensock.com/docs/v3/GSAP/CorePlugins/CSSPlugin, https://greensock.com/get-started/
