@@ -322,11 +322,19 @@ For this seconds design, I added what I felt like my first design for this landi
 
 [[/images/filtering3.png]]
 
-Because I want the user to distinguish the filters as well as the names of the villagers easier, I decided to change to color of the filter and the search bar. I chose for green, because this is a color that comes back alot in the animal crossing design (aside from the turquoise, but since I'll be using a similair color for the male gender, I decided not to go with turquoise). This is the final design I'll be using for my Hi-Fi, however I still made a different design just to try out a different position:
+Because I want the user to distinguish the filters as well as the names of the villagers easier, I decided to change to color of the filter and the search bar. I chose for green, because this is a color that comes back alot in the animal crossing design (aside from the turquoise, but since I'll be using a similair color for the male gender, I decided not to go with turquoise). This is the final design I'll be using for my Hi-Fi (with some additional changes I'll adress in point 4), however I still made a different design just to try out a different position:
 
 [[/images/filtering4.png]]
 
-I just don't like this "new position" of filters and search bar. I feel like it just takes up too much space and the "star of the show" should be the villagers being displayed. This is why I'm going with my previous design above (see the first picture underneath "3. Changing the color of the filters and the search bar").
+I just don't like this "new position" of filters and search bar. I feel like it just takes up too much space and the "star of the show" should be the villagers being displayed. I actually liked my previous design a lot more.
+
+4. Dealing with the graph situation
+
+Later on I'll be talking about how I added a graph in and that I had to think of a way to navigate to it. Because this part of the process took a few weeks later than my initial design, it may look "very sudden" that I changed the design here, but it will make sense when I'm talking about "tree chart or bar chart"
+
+[[/images/hifi7.png]]
+
+As you can see, I decided to go with my third design (the first option) for the filters. I just changed the heading here, due to the need for navigation to the graph page.
 
 ## Detail page | similair villagers
 
@@ -348,15 +356,39 @@ When I have time left, I also want add some sort of explanation for what some th
 
 If you would hover over the legend, you see question marks show up. If you click on one them, it will give you some sort of explanation about it. I would have to hand-write these explanations myself though, as this is of course not included in the API.
 
-## Tree Chart
+## Tree chart or bar chart
 
-This is the very last thing I added in my design, because I realized in week 5 that my design was lacking something I could make in d3.js. Like I explained in my Lo-Fi, it's just a different way to view all villagers. Since the tree chart could be too small, I also added a zoom in and out button on the left.
+The very last thing I started working on was thinking about what else I could add in my concept. I felt like my concept alone wasn't enough as a d3.js project, so I thought that maybe if I add in a chart, everything will be fine.
+
+First I thought of some tree chart. Since the tree chart could be too small, I also added a zoom in and out button on the left.
 
 [[/images/hifi5.png]]
 
+When I turned this design idea into a Hi-Fi, I felt like it wasn't really "adding" anything important to my design. Sure I could show villagers here in different categories, but it just felt like it didn't belong in this project. This is why I tried out a bar chart instead that you could filter as user and it will show how many villagers belong in this category.
+
+First I kept thinking about how to add a button on the page to go to the graph. I really didn't like the design I chose for my tree map, where there is a button you click on and it shows you a different view. To me, this showed inconsistency with the rest of the filters. For this I made different designs:
+
+1. Adding two "sticky" navigation blocks on top of the page
+
+[[/images/hifi6.png]]
+
+My first thought was to make two blocks on top of the page. I even tried different colors, but I knew this design just wasn't it. It made the page look out of balance in my opinion.
+
+2. Adding a navigation bar
+
+[[/images/hifi7.png]]
+
+My second and chosen design was to simply add a navigation bar, with a tab for the overview and a tab for the graph. I also added the title in the navigation bar, because it just fit a bit more with the page. It didn't looked cluttered or anything (in my opinion).
+
+For my graph I also made a screen:
+
+[[/images/hifi8.png]]
+
+I was actually very happy with this design, as it almost looks like my landing page. This is what I'll be using as my final design.
+
 # User flow
 
-I made a user flow, so it's clear how the flow of the user looks like through my application. Since you can either choose male or female, I left both screens in, but they're essentially at the "same level" if that makes sense.
+I made a user flow, so it's clear how the flow of the user looks like through my application. Since you can either choose male or female, I left both screens in, but they're essentially at the "same level" if that makes sense. I also added in my graph
 
 [[/images/userpng.png]]
 
