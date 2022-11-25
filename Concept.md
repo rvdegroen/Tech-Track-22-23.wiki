@@ -13,7 +13,7 @@ My concept is called "Similar Villagers for ACNH". It's all about finding simila
 
 # Why this concept?
 
-I chose this concept because I have never seen a website or application that shows similair villagers based on gender, personalities and species. Often when I play Animal Crossing New Horizons myself, I would like to meet certain villagers with certain characteristics. For example I really like cats and elephants. I also really like peppy (energetic) or uchi (previously known as sisterly and are very caring towards the player) villagers, however I don't always remember the personality of a villager and often I do get curious if there are other villagers "out there" that are like my favourite villager.
+I chose this concept because I have never seen a website or application that shows similar villagers based on gender, personalities and species. Often when I play Animal Crossing New Horizons myself, I would like to meet certain villagers with certain characteristics. For example I really like cats and elephants. I also really like peppy (energetic) or uchi (previously known as sisterly and are very caring towards the player) villagers, however I don't always remember the personality of a villager and often I do get curious if there are other villagers "out there" that are like my favourite villager.
 
 Another reason why I chose this concept is because sometimes you get a choice of who comes to live on your island. I don't always remember someone's personality but I do remember alot of other villagers and how they treat me in inside the game. Personally I really like cats and elephants because they looks so cute in my opinion and usually I do want to have one of them living on my island just because of their appearance, but sometimes I get disappointed with their personality, so this application would be really handy for that.
 
@@ -50,7 +50,7 @@ For this project I made a requirements list in "almost" a MoSCoW format. I did t
 Must | I NEED this in my application:
 
 - I want the user to see an overview of all villagers from the ACNH game.
-- I want the user to be able to select a villager and see similair villagers with the same characteristics (gender, personality & species).
+- I want the user to be able to select a villager and see similar villagers with the same characteristics (gender, personality & species).
 - I want the user to get help when that is needed (legend, question mark buttons).
 
 Should | I SHOULD have this in my application:
