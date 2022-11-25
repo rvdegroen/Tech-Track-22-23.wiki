@@ -7,7 +7,7 @@
 
 # My concept: similar villagers for ACNH
 
-[[./images/logo.png]]
+[[/images/logo.png]]
 
 My concept is called "Similar Villagers for ACNH". It's all about finding similarities in villagers based on gender, personalities and species. The above logo is a logo I created for my concept. The leaf is the "well-known" leaf from Animal Crossing. I just added a gradient in the colors that is used for the tiny leaf within the New Horizons game. I made a small "roof" on top of it, for the villagers. After all, my concept is all about the villagers of Animal Crossing New Horizons.
 
