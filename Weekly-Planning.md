@@ -101,4 +101,8 @@ I changed the order of my wiki during this week. So some things I wrote above ar
 
 ## Doubts
 
-While I had constantly doubts about my concept and kept making changes, during this week I started having even more doubts about my concept. Suddenly I wasn't sure if this was really a D3.js project. I was unsure of many things. I wasn't sure if I was going to make the deadline. This week was incredibly stressful so I tried to just work as much as possible on my project at home and look at slides from school. Looking back on it, I probably had to go to someone and just ask, but I was too afraid to hear that I'd have to re-do everything.
+While I had constantly doubts about my concept and kept making changes, during this week I started having even more doubts about my concept. Suddenly I wasn't sure if this was really a D3.js project, so I changed up my concept a little bit, added in a bar chart which you can filter and asked a teacher about it, who said all components I had in my concept were essential for this project. This week was incredibly stressful so I tried to just work as much as possible on my project at home and look at slides from school.
+
+## Coding
+
+I actively started to code this week on my project, because I kept having doubts which would just stop me from coding the previous weeks. I knew I had to hurry.
