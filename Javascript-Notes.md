@@ -80,9 +80,89 @@ displayName("Smitty", "Jensen", "Werben", "Jager", "Man");
 
 # Javascript destructuring
 
-Destructuring is according to [FreeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/use-destructuring-assignment-to-extract-values-from-objects), for neatly assigning values taken directly from an object and was introduced in ES6. In [this video](https://www.youtube.com/watch?v=NIq3qLaHCIs), destructuring gets explained as ""
+Destructuring is according to [FreeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/use-destructuring-assignment-to-extract-values-from-objects), for neatly assigning values taken directly from an object and was introduced in ES6. In [this video](https://www.youtube.com/watch?v=NIq3qLaHCIs), destructuring gets explained as "when you take an object or array and convert these into smaller objects or smaller arrays or smaller variables".
+
+## How does it work?
+
+First we need to know what "destructuring" looks like: `const [variable you want] = array or object you want to destructure;`.
+With this we can say:
+
+1. You take the element (array or object) and put it on the right side of the equals sign: `const [] = array to destructure`
+2. When you want to destructure an array you use `[]`, like so: `const [array] = ...`
+3. The position of the variables within the array or `[]`, decided where the values are gonna get "pulled out" from the that you're destructuring
+4. To skip elements in the `[]`, you use `,,`, like so: `const [value1,, value3] = array to destructure`: value2 gets skipped
+5. To get the "rest" of the values inside `[]` we use the spread operator (`...`), like so: `const [element1,, element3, ...rest] = array to destructure`
 
 This here below is to give you an example of what destructuring looks like:
+
+```
+
+// you want the first two characters from the array:
+const alphabet ["A", "B", "C", "D"];
+
+// ES5 method:
+const a = alphabet[a];
+const b = alphabet[b];
+
+console.log(a);
+console.log(b);
+
+// ES6 method | destructuring:
+
+const [a, b] = alphabet;
+
+console.log(a);
+console.log(b);
+
+// ES6 method 2 | skipping value b and saving everything after value c
+const [a,, c, ...rest] = alphabet;
+
+console.log(a);
+console.log(b);
+console.log(rest);
+
+// ES6 method 3 | combining two arrays together
+const alphabet ["A", "B", "C", "D"];
+const numbers ["1", "2", "3", "4"];
+
+const newArray = [...alphabet, ...numbers];
+
+console.log(newArray);
+
+// ES6 method 4 | destructure a function
+
+function sumAndMultiply(a, b) {
+   return[a+b, a*b]
+}
+
+const [sum, multiply] = sumAndMultiply(2,3);
+
+console.log(sum);
+console.log(multiply);
+
+// FreeCodeCamp example:
+
+const HIGH_TEMPERATURES = {
+  yesterday: 75,
+  today: 77,
+  tomorrow: 80
+};
+
+// destructuring | giving new variable names
+const { today: highToday, tomorrow: highTomorrow } = HIGH_TEMPERATURES;
+
+// ES6 with nested object destructuring:
+
+const LOCAL_FORECAST = {
+  yesterday: { low: 61, high: 75 },
+  today: { low: 64, high: 77 },
+  tomorrow: { low: 68, high: 80 }
+};
+
+// assign new varible lowToday to low and highToday to high
+const { today: { low: lowToday, high: highToday } } = LOCAL_FORECAST;
+
+```
 
 # Array.map()
 
