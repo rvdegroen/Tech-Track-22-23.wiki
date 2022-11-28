@@ -23,7 +23,7 @@ MDN describes fetch() as an "API that provides a javascript interface for access
 
 To put it short: it allows you to fetch all sorts of data, information or even images. Fetch can both use the 'GET' and 'POST' requests.
 
-## Anatomy of Fetch()
+## Anatomy of fetch()
 
 These are the steps to use fetch():
 
@@ -36,4 +36,58 @@ These are the steps to use fetch():
 3. Completion of data stream
    - Grab data the data that's in the body of the response
 
-Source: https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch#:~:text=The%20Fetch%20API%20provides%20a,resources%20asynchronously%20across%20the%20network.
+# Parameters and arguments
+
+In [this video](https://www.youtube.com/watch?v=lqwghHJraag) it is explained that "a parameter is a variable which is part of a methods signature" or to keep it short: parameters are variables. Meanwhile arguments are expressions or values. To give you an example of what the difference is between the two, I created an example function:
+
+```
+//a,b are parameters or variabels
+const exampleFunction = (a,b) => {
+   console.log(a+b);
+}
+
+// 5,3 are arguments or expressions/values
+exampleFunction(5,3);
+```
+
+## Rest parameter & spread operator
+
+ES6 introduced rest paramaters for function parameters. [FreeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/use-the-rest-parameter-with-function-parameters) explains that "with a rest parameter, you can create functions that take a variable number of arguments. These arguments are stored in an array that can be accessed later from inside the function". The three dots `...` its also called a spread operator In the example below, which was also provided by FreeCodeCamp, it should give you a clearer idea of what a restful parameter is.
+
+```
+function howMany(...args) {
+  return "You have passed " + args.length + " arguments.";
+}
+
+// the console would display "you have passed 3 arguments":
+console.log(howMany(0, 1, 2));
+
+// the console would display "you have passed 4 arguments":
+console.log(howMany("string", null, [1, 2, 3], { }));
+```
+
+Another example I got from [this video](https://www.youtube.com/watch?v=eYLaxFOjIOA) is:
+
+```
+const displayName = (first, last, ...middle) => {
+console.log(first, middle.join(" "), last);
+}
+
+// output in console: Smitty Werben Jager Man Jensen
+displayName("Smitty", "Jensen", "Werben", "Jager", "Man");
+
+```
+
+# Javascript destructuring
+
+Destructuring is according to [FreeCodeCamp](https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/use-destructuring-assignment-to-extract-values-from-objects), for neatly assigning values taken directly from an object and was introduced in ES6. In [this video](https://www.youtube.com/watch?v=NIq3qLaHCIs), destructuring gets explained as ""
+
+This here below is to give you an example of what destructuring looks like:
+
+# Array.map()
+
+# Array.filter()
+
+# Array.reduce()
+
+Source: https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch#:~:text=The%20Fetch%20API%20provides%20a,resources%20asynchronously%20across%20the%20network, https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/#es6, https://www.dopinger.com/blog/what-are-parameters-in-programming, https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/use-the-spread-operator-to-evaluate-arrays-in-place
