@@ -164,10 +164,18 @@ const { today: { low: lowToday, high: highToday } } = LOCAL_FORECAST;
 
 ```
 
-# Array.map()
+# Modifying arrays
 
-# Array.filter()
+Arrays are mutable, which means that you can modify arrays with different methods. I'll be mentioning the following methods:
 
-# Array.reduce()
+- array.push()
+- array.unshift()
+- array.map()
+- array.filter()
+- array.recude()
+
+## array.push()
+
+## array.unshift()
 
 Source: https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch#:~:text=The%20Fetch%20API%20provides%20a,resources%20asynchronously%20across%20the%20network, https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/#es6, https://www.dopinger.com/blog/what-are-parameters-in-programming, https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/use-the-spread-operator-to-evaluate-arrays-in-place
