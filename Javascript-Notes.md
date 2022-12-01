@@ -174,8 +174,12 @@ Arrays are mutable, which means that you can modify arrays with different method
 - array.filter()
 - array.recude()
 
-## array.push()
+## array.reduce()
 
-## array.unshift()
+The `reduce()` array method is according to [this websited](https://code.tutsplus.com/articles/5-real-life-uses-for-the-javascript-reduce-method--cms-39096) used to perform an accumulative action on an array.
+
+## array.map()
+
+## array.filter()
 
 Source: https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch#:~:text=The%20Fetch%20API%20provides%20a,resources%20asynchronously%20across%20the%20network, https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/#es6, https://www.dopinger.com/blog/what-are-parameters-in-programming, https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/use-the-spread-operator-to-evaluate-arrays-in-place
