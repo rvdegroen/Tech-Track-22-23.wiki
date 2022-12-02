@@ -35,3 +35,115 @@ This printed every villager in the console, which gave me the conclusion that my
 [week 4]
 
 For this project I only want to fetch the data I need and to do this I need to transform the data.
+
+# Reduce
+
+I used the array method reduce for several things, but mainly for my filter on the overview page as well as in my bar chart.
+
+Overview page:
+
+```
+
+// function to put available genders, species and personalities in the dropdown menu as $option element
+const filterOptions = async () => {
+  // fetch villagers function
+  const villagers = await fetchVillagers();
+
+  // use ... to convert array into a set of arguments of a function
+  // filter is to take something out of the object
+  // reduce maps and filters in a single pass
+  const allGender = villagers.reduce(
+    (accumulator, currentValue) => [...accumulator, currentValue.gender],
+    []
+  );
+  const allPersonalities = villagers.reduce(
+    (accumulator, currentValue) => [...accumulator, currentValue.personality],
+    []
+  );
+  const allSpecies = villagers.reduce(
+    (accumulator, currentValue) => [...accumulator, currentValue.species],
+    []
+  );
+
+```
+
+bar chart page:
+
+```
+
+const showGender = async () => {
+  const villagers = await fetchVillagers();
+  const genderStatistics = villagers.reduce(
+    (accumulator, currentValue) => {
+      const newValueForAccumulator = [...accumulator];
+      const index = currentValue.gender === "Male" ? 0 : 1;
+      newValueForAccumulator[index].count = newValueForAccumulator[index].count + 1;
+      return newValueForAccumulator;
+    },
+    [
+      // objects for newValueForAccumulator with value of count
+      { gender: "Male", count: 0 },
+      { gender: "Female", count: 0 },
+    ]
+  );
+  const myBarChart = BarChart(genderStatistics, {
+    x: (data) => data.gender,
+    y: (data) => data.count,
+    color: "steelblue",
+    width: 965,
+    height: 526,
+    // yFormat: "",
+    yLabel: "↑ Total villagers",
+  });
+
+  d3.select("#barChart").node().innerHTML = "";
+  d3.select("#barChart").node().appendChild(myBarChart);
+};
+
+```
+
+# Filter
+
+I used the array method `filter` for my search bar as well to show the filtered villagers on the overview page.
+
+```
+
+
+// function for when you use the filter on the overview page
+const filterVillager = async (event) => {
+  $villagers.innerHTML = "";
+
+  // fetch villagers function
+  let villagers = await fetchVillagers();
+
+  // search bar
+  // if the user entered something, it will filter the villagers
+  if ($search.value !== "") {
+    villagers = villagers.filter((villager) =>
+      villager.name["name-EUen"].toLowerCase().startsWith($search.value.toLowerCase())
+    );
+  }
+  console.log($search.value, "value");
+
+  // filter function for gender: only the villagers with the same gender value stays
+  if ($gender.value !== "none") {
+    villagers = villagers.filter((villager) => villager.gender === $gender.value);
+  }
+
+  // filter function for personality: only the villagers with the same personality value stays
+  if ($personality.value !== "none") {
+    villagers = villagers.filter((villager) => villager.personality === $personality.value);
+  }
+
+  // filter function for species: only the villagers with the same species value stays
+  if ($species.value !== "none") {
+    villagers = villagers.filter((villager) => villager.species === $species.value);
+  }
+
+  // for every filtered villager, create villager icon
+  for (const villager of villagers) {
+    createVillagerIcon(villager);
+  }
+};
+
+```
