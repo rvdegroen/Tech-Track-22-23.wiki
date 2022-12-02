@@ -15,7 +15,7 @@ I didn't have that much feedback. During these past few weeks, there have been s
 
 ## Feedback 1
 
-[[./images/sketch1.png]]
+[[/images/sketch1.png]]
 
 # Feedback
 
