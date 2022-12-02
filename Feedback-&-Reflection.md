@@ -1,9 +1,8 @@
 # Table of Contents
 
-- [](#)
-- [](#)
-- [](#)
-- [](#)
+- [About this page](#about-this-page)
+- [Feedback](#feedback)
+- [Final reflection](#final-reflection)
 
 # About this page
 
@@ -43,4 +42,12 @@ In week 5, I went back to the teachers to ask if my concept (the concept from fe
 
 # Final reflection
 
-Looking back, there are several things I wish I had done differently:
+Looking back, I honestly wish I was just more motivated for this course. Back when we had summer vacation, I remember that I secretly peeked on the Github page of this course but of last year and it got me really excited over nothing, because I thought we were going to do React. I think if I had not seen that, I might would've been more motivated for this course. I don't know why I was hoping until week 3 that we would get to do something with React. After week 3 I realized that I would have to learn React on my own and it really made me not like he D3 library.
+
+This is also why I started so incredibly late with the D3 library: it really demotivated and disappointed me, so I did the fun stuff first and D3 last and I wish I didn't do it last. It was so hard. I didn't understand the documentation at all. I just tried out several things. I looked up different tutorials how other people do it and after a while I felt like I kind of understood it.
+
+I really liked working on my wiki. I realized I can spent literally HOURS writing my wiki, but at some point I should learn how to stop myself.
+
+Overall I didn't really enjoy this course as I liked the course of Block Tech, for example, because the things we learned then we're so interesting to me, whereas the things we learned now, were less interesting to me (I did like learning more about array methods tho), but I'm mainly talking about the D3 library.
+
+After this course I think I can softly conclude: I don't think I like information design (or maybe I do and I was just too overwhelmed with disappointment).

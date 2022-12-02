@@ -1,9 +1,11 @@
 # Table of Contents
 
-- [](#)
-- [](#)
-- [](#)
-- [](#)
+- [About data structure](#about-data-structure)
+- [What data am I working with?](#what-data-am-i-working-with-)
+- [Testing my API](#testing-my-api)
+- [Transforming the data ❗](#transforming-the-data--)
+- [Reduce](#reduce)
+- [Filter](#filter)
 
 # About data structure
 
