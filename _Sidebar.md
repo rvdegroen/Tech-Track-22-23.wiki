@@ -12,7 +12,7 @@
 
 - [Concept](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept) ✔
 - [Concept Visualizations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations) ✔
-- [Data Structure](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Data-Structure) ❗
+- [Data Structure](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Data-Structure) ✔
 
 ## Technical Research
 
@@ -34,4 +34,4 @@
 ## Process
 
 - [Weekly Planning](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Weekly-Planning) ✔
-- [Feedback & Reflection](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Feedback-&-Reflection) ❗ almost lastly
+- [Feedback & Reflection](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Feedback-&-Reflection)
