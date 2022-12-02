@@ -1,9 +1,14 @@
 # Table of Contents
 
-- [](#)
-- [](#)
-- [](#)
-- [](#)
+- [Who is Roos Verkade?](#who-is-roos-verkade-)
+- [About NOSop3](#about-nosop3)
+- [What is an interactive?](#what-is-an-interactive-)
+- [How do people look at you visalization?](#how-do-people-look-at-you-visalization-)
+- [What do you want to communicate](#what-do-you-want-to-communicate)
+- [Interactive complexity](#interactive-complexity)
+- [Visualization](#visualization)
+- [How do they Work at NPOp3?](#how-do-they-work-at-npop3-)
+- [Cliché and Summary](#clich--and-summary)
 
 # Who is Roos Verkade?
 
