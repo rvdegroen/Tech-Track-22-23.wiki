@@ -19,6 +19,7 @@
 - [Vite](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Vite) ❗
 - [D3](https://github.com/rvdegroen/Tech-Track-22-23/wiki/D3) ❗
 - [GSAP](https://github.com/rvdegroen/Tech-Track-22-23/wiki/GSAP) ❗ almost
+- [Axios](https://github.com/rvdegroen/Tech-Track-22-23/wiki/AxiosP)
 - [Css Animations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Css-Animations) ❗
 - [Terminology](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Terminology) ✔
 - [Javascript Notes](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Javascript-Notes)
