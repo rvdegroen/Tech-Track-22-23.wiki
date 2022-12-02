@@ -34,4 +34,4 @@
 ## Process
 
 - [Weekly Planning](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Weekly-Planning) ✔
-- [Feedback & Reflection](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Feedback-&-Reflection)
+- [Feedback & Reflection](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Feedback-&-Reflection) ✔
