@@ -1,7 +1,7 @@
 # Table of Contents
 
-- [My Ideas](#My-Ideas)
-- [Chosen Idea](#Chosen-Idea)
+- [My ideas divided in different topics](#my-ideas-divided-in-different-topics)
+- [Chosen idea](#chosen-idea)
 
 # My ideas divided in different topics
 

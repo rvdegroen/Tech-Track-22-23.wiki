@@ -3,7 +3,8 @@
 - [What to expect from this page](#what-to-expect-from-this-page)
 - [From sketch to Lo-Fi](#from-sketch-to-lo-fi)
 - [My Hi-Fi](#my-hi-fi)
-- [User flow](#user-flow)
+- [User flow of my Hi-Fi](#user-flow-of-my-hi-fi)
+- [Actual user flow](#actual-user-flow)
 - [My final product](#my-final-product)
 
 # What to expect from this page
@@ -386,12 +387,48 @@ For my graph I also made a screen:
 
 I was actually very happy with this design, as it almost looks like my landing page. This is what I'll be using as my final design.
 
-# User flow
+# User flow of my Hi-Fi
 
-I made a user flow, so it's clear how the flow of the user looks like through my application. Since you can either choose male or female, I left both screens in, but they're essentially at the "same level" if that makes sense. I also added in my graph
+I made a user flow, so it's clear how the flow of the user looks like through my application. Since you can either choose male or female, I left both screens in, but they're essentially at the "same level" if that makes sense. This is made with my Hi-Fi design.
 
 [[/images/userpng.png]]
 
+# Actual user flow
+
+The actual user flow looks a little bit different, because I didn't have enough time to implement an overlay page. I'm also missing icons and the border for my villagers. Anyways, my actual user flow looks like this in my actual [app](https://tech-track-22-23-jet.vercel.app/):
+
+[[/images/user.png]]
+
 # My final product
 
-[week 6]
+I also showed this on the page of my concept but I'll show it here again:
+
+1. Overview page / Landing page
+
+On this page you can search for villagers by name or filter by gender, species or personality.
+
+[[/images/ui1.png]]
+
+2. Villager detail page & similar villagers
+
+On this page you can see the villager you have selected. This villager is central positioned on the page almost like a card that you can click away (this idea comes from the amiibo cards). Below the selected villager you can see villagers that share the common gender, personality and species.
+
+[[/images/ui3.png]]
+
+3. Bar chart page
+
+On this page you can click on a button and see the bar chart for all genders, species or all personalities.
+
+[[/images/ui2.png]]
+
+4. Bar chart for genders
+
+This is to show how the bar chart looks like when you click on genders. I didn't style the bar charts the way I wanted to, due to the deadline.
+
+[[/images/ui4.png]]
+
+5. Bar chart for species
+
+Even thoug I've already shown the bar chaty of gender, I also wanted to show how the bar chart looks like when there are alot more variables to display.
+
+[[/images/ui5.png]]

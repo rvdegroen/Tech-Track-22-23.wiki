@@ -1,9 +1,12 @@
 # Table of Contents
 
-- [](#)
-- [](#)
-- [](#)
-- [](#)
+- [My concept: similar villagers for ACNH](#my-concept--similar-villagers-for-acnh)
+- [Why this concept?](#why-this-concept-)
+- [Why choosing certain characteristics?](#why-choosing-certain-characteristics-)
+- [Storytelling | the story behind my concept](#storytelling---the-story-behind-my-concept)
+- [The audience](#the-audience)
+- [Requirements list](#requirements-list)
+- [Interface](#interface)
 
 # My concept: similar villagers for ACNH
 
@@ -27,13 +30,21 @@ The "story" behind my concept is to give the user information on villagers and w
 
 [[/images/hifi3.png]]
 
-I chose to use hexagons as portay of the villagers, because it looks like they would fit right next to each other if you would remove all the space around them and their name. These characters are called "villagers" inside the Animal Crossing New Horizons game and with that I wanted it to look like they're villagers of each other with that shape.
+1. I chose to use hexagons as portay of the villagers, because it looks like they would fit right next to each other if you would remove all the space around them and their name. These characters are called "villagers" inside the Animal Crossing New Horizons game and with that I wanted it to look like they're villagers of each other with that shape.
 
 [[/images/filtering4.png]]
 
-I've tried my best to communicate what kind of personality each villagers has with illustrations displaying the "energy" of each personality. For example a peppy villager is known as a "happy" and "energetic" personality. I tried to display the energy and happiness through a rainbow. I can imagine for players who don't know that much about personalities would like an explanation so if I have time I would add that too, hoping that next time they can remember the personalities by their illustrations.
+2. I've tried my best to communicate what kind of personality each villagers has with illustrations displaying the "energy" of each personality. For example a peppy villager is known as a "happy" and "energetic" personality. I tried to display the energy and happiness through a rainbow. I can imagine for players who don't know that much about personalities would like an explanation so if I have time I would add that too, hoping that next time they can remember the personalities by their illustrations.
 
 [[/images/hifi4.png]]
+
+[[/images/personality.png]]
+
+3. Finally I got to idea to show my selected villager on a card that you can click away from the amiibo cards: in the game amiibo cards let's you invite the villager on your island. In my concept, it shows you that that's the villager you have "selected" and it shows you the similar villagers of that villager.
+
+[[/images/amiibo.png]]
+
+[[/images/detail1.png]]
 
 # The audience
 
@@ -51,21 +62,44 @@ Must | I NEED this in my application:
 
 - I want the user to see an overview of all villagers from the ACNH game.
 - I want the user to be able to select a villager and see similar villagers with the same characteristics (gender, personality & species).
-- I want the user to get help when that is needed (legend, question mark buttons).
+- I want the user to be able to see a graph that they can filter on gender, personalities or species.
 
 Should | I SHOULD have this in my application:
 
 - I want the user to be able to search for a specific villager by name.
 - I want the user to be able to filter villagers by certain characteristics (gender, personality & species).
-
-# User flow
-
-I made a user flow, so it's clear how the flow of the user looks like through my application. Since you can either choose male or female, I left both screens in, but they're essentially at the "same level" if that makes sense. This is made with my [Hi-Fi design](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations).
-
-[[/images/userpng.png]]
+- I want the user to get help when that is needed (legend, question mark buttons, overlay).
 
 # Interface
 
 Here you can find screenshots of my final product. On the page [Concept Visualizations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations) you can find my Lo-Fi, my Hi-Fi as well as the same screenshots of my final product here underneath (since they also belong there as concept visualizations).
 
-[week 6: actual product]
+1. Overview page / Landing page
+
+On this page you can search for villagers by name or filter by gender, species or personality.
+
+[[/images/ui1.png]]
+
+2. Villager detail page & similar villagers
+
+On this page you can see the villager you have selected. This villager is central positioned on the page almost like a card that you can click away (this idea comes from the amiibo cards). Below the selected villager you can see villagers that share the common gender, personality and species.
+
+[[/images/ui3.png]]
+
+3. Bar chart page
+
+On this page you can click on a button and see the bar chart for all genders, species or all personalities.
+
+[[/images/ui2.png]]
+
+4. Bar chart for genders
+
+This is to show how the bar chart looks like when you click on genders. I didn't style the bar charts the way I wanted to, due to the deadline.
+
+[[/images/ui4.png]]
+
+5. Bar chart for species
+
+Even thoug I've already shown the bar chaty of gender, I also wanted to show how the bar chart looks like when there are alot more variables to display.
+
+[[/images/ui5.png]]

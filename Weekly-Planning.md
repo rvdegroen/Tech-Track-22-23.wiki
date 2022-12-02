@@ -1,9 +1,12 @@
 # Table of Contents
 
-- [](#)
-- [](#)
-- [](#)
-- [](#)
+- [About weekly planning](#about-weekly-planning)
+- [Week 1](#week-1)
+- [Week 2](#week-2)
+- [Week 3](#week-3)
+- [Week 4](#week-4)
+- [Week 5](#week-5)
+- [Week 6](#week-6)
 
 # About weekly planning
 
@@ -121,7 +124,7 @@ The very last thing I did after I was done with coding, was finishing this wiki 
 
 ## Finished my project & deployed it
 
-This week I finished coding my project and it's main functionalities. I also deployed my project on [Vercel](https://tech-track-22-23-5v59os43e-rvdegroen.vercel.app/) and [Netlify](https://storied-yeot-db056a.netlify.app/): I got an error on Vercel and thought Netlify would not give me the error, but it did. The error happened when I clicked on a different HTML page within my project. I fixed this issue by making a Vite configuration and followed this tutorial for multi pages: https://vitejs.dev/guide/build.html#multi-page-app.
+This week I finished coding my project and it's main functionalities. I also deployed my project on [Vercel](https://tech-track-22-23-jet.vercel.app/) and [Netlify](https://storied-yeot-db056a.netlify.app/): I got an error on Vercel and thought Netlify would not give me the error, but it did. The error happened when I clicked on a different HTML page within my project. I fixed this issue by making a Vite configuration and followed this tutorial for multi pages: https://vitejs.dev/guide/build.html#multi-page-app.
 
 ## What I couldn't finish
 

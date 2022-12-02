@@ -1,19 +1,69 @@
 # Table of Contents
 
-- [](#)
-- [](#)
-- [](#)
-- [](#)
+- [Table of Contents](#table-of-contents)
+- [About this page](#about-this-page)
+- [How do we animate in css?](#how-do-we-animate-in-css-)
+- [Scroll snap](#scroll-snap)
 
 # About this page
 
-This page is all about Css and to be more specific: animating in Css. Everything I have seen or watched or looked up that has something to do with Css animations.
+This page is all about Css and to be more specific: animating in Css. Everything I have seen or watched or looked up that has something to do with Css animations. I will keep this page very basic, so please keep that in mind.
 
 # How do we animate in css?
 
-## Transitions
+According to [w3schools](https://www.w3schools.com/css/css3_animations.asp), css animtions allows us to animate the HTML without using Javascript or Flash. It lets you to gradually style the element into another style. I'll only talk about two properties:
+
+1. Keyframes
+2. Animation shorthand
+
+[Here](https://www.w3schools.com/css/css3_animations.asp) you can fidn more properties to animate.
 
 ## Keyframes
+
+According to [w3schools](https://www.w3schools.com/css/css3_animations.asp), you must first specify some keyframes for the animation to use CSS animations. When you specify CSS styles within the `@keyframes` rule, the animation will gradually change the style to another at certain times. You must bind this animation to an element like so:
+
+```
+/* src: https://www.w3schools.com/css/css3_animations.asp*/
+@keyframes example {
+ from {background-color: red;}
+ to {background-color: yellow;}
+}
+
+/* The element to apply the animation to */
+div {
+ width: 100px;
+ height: 100px;
+ background-color: red;
+ animation-name: example;
+ animation-duration: 4s;
+}
+
+```
+
+## Animation shorthand
+
+Animations can be written "shorter", to demonstrate this, this here below shows the uses of the six animation properties:
+
+```
+
+/*How you would normally code it:*/
+
+div {
+  animation-name: example;
+  animation-duration: 5s;
+  animation-timing-function: linear;
+  animation-delay: 2s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+/*How to write the same thing but short:*/
+
+div {
+  animation: example 5s linear 2s infinite alternate;
+}
+
+```
 
 # Scroll snap
 

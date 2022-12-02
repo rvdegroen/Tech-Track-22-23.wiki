@@ -1,9 +1,12 @@
 # Table of Contents
 
-- [](#)
-- [](#)
-- [](#)
-- [](#)
+- [About this page](#about-this-page)
+- [What is an API?](#what-is-an-api-)
+- [Fetch()](#fetch--)
+- [Parameters and arguments](#parameters-and-arguments)
+- [Javascript destructuring](#javascript-destructuring)
+- [Modifying arrays](#modifying-arrays)
+- [Sources](#sources)
 
 # About this page
 
@@ -166,20 +169,93 @@ const { today: { low: lowToday, high: highToday } } = LOCAL_FORECAST;
 
 # Modifying arrays
 
-Arrays are mutable, which means that you can modify arrays with different methods. I'll be mentioning the following methods:
+Arrays are mutable, which means that you can modify arrays with different methods. I found this image from [this page](https://www.instagram.com/p/ClqJkWnLzDo/?igshid=YmMyMTA2M2Y=) and thought that it was useful to show what different array methods can do:
 
-- array.push()
-- array.unshift()
-- array.map()
-- array.filter()
+[[/images/methods.png]]
+
+I'll be mentioning the following methods:
+
 - array.recude()
+- array.filter()
+- array.map()
 
 ## array.reduce()
 
 The `reduce()` array method is according to [this websited](https://code.tutsplus.com/articles/5-real-life-uses-for-the-javascript-reduce-method--cms-39096) used to perform an accumulative action on an array.
 
-## array.map()
+The syntax for this is: ([source MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/reduce))
+
+```
+
+// Arrow function
+reduce((accumulator, currentValue) => { /* … */ })
+reduce((accumulator, currentValue, currentIndex) => { /* … */ })
+reduce((accumulator, currentValue, currentIndex, array) => { /* … */ })
+
+reduce((accumulator, currentValue) => { /* … */ }, initialValue)
+reduce((accumulator, currentValue, currentIndex) => { /* … */ }, initialValue)
+reduce((accumulator, currentValue, currentIndex, array) => { /* … */ }, initialValue)
+
+// Callback function
+reduce(callbackFn)
+reduce(callbackFn, initialValue)
+
+// Inline callback function
+reduce(function (accumulator, currentValue) { /* … */ })
+reduce(function (accumulator, currentValue, currentIndex) { /* … */ })
+reduce(function (accumulator, currentValue, currentIndex, array) { /* … */ })
+
+reduce(function (accumulator, currentValue) { /* … */ }, initialValue)
+reduce(function (accumulator, currentValue, currentIndex) { /* … */ }, initialValue)
+reduce(function (accumulator, currentValue, currentIndex, array) { /* … */ }, initialValue)
+
+```
 
 ## array.filter()
 
-Source: https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch#:~:text=The%20Fetch%20API%20provides%20a,resources%20asynchronously%20across%20the%20network, https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/#es6, https://www.dopinger.com/blog/what-are-parameters-in-programming, https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/use-the-spread-operator-to-evaluate-arrays-in-place
+Array.filter creates a new array and is able to remove certain variables out of the array.
+
+An example on how to use this is (example shown in [this video](https://www.youtube.com/watch?v=4_iT6EGkQfk)):
+
+```
+
+const number = [1, -1, 2, 3];
+
+const filtered = numbers.filter(function(value) {
+   return value >= 0;
+})
+
+// console won't show -1
+
+console.log(filtered);
+
+
+```
+
+## array.map()
+
+Array.map creates a new array and according to [Programming with Mosh](https://www.youtube.com/watch?v=G3BS3sh3D8Q) we can map each item in the array to something else.
+
+An example on how to use this is (example shown in video):
+
+```
+// How to show numbers in a li element
+
+const number = [1, -1, 2, 3];
+
+const filtered = numbers.filter(n => n => 0);
+
+filtered.map(n => "<li>" + n + "</li>")
+
+console.log(filtered);
+
+```
+
+# Sources
+
+1. https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch#:~:text=The%20Fetch%20API%20provides%20a,resources%20asynchronously%20across%20the%20network
+2. https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/#es6
+3. https://www.dopinger.com/blog/what-are-parameters-in-programming
+4. https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/es6/use-the-spread-operator-to-evaluate-arrays-in-place
+5. https://www.youtube.com/watch?v=4_iT6EGkQfk
+6. https://www.instagram.com/p/ClqJkWnLzDo/?igshid=YmMyMTA2M2Y=

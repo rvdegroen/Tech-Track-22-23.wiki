@@ -1,10 +1,9 @@
 # Table of Contents
 
-- [Visualization Research & My Idea](#visualization-research---my-idea)
-- [Inspiration Projects](#inspiration-projects)
-- [Data Visualization Inspirations](#data-visualization-inspirations)
-- [My Own Visualizations](#my-own-visualizations)
-- [From Sketch to Lo-Fi](#from-sketch-to-lo-fi)
+- [What to expect on this page](#what-to-expect-on-this-page)
+- [Inspiration projects](#inspiration-projects)
+- [Data visualization inspirations](#data-visualization-inspirations)
+- [My own visualizations](#my-own-visualizations)
 
 # What to expect on this page
 

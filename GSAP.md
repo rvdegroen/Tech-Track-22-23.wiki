@@ -1,9 +1,9 @@
 # Table of Contents
 
-- [](#)
-- [](#)
-- [](#)
-- [](#)
+- [What is GSAP?](#what-is-gsap-)
+- [Why use GSAP?](#why-use-gsap-)
+- [How do we use GSAP?](#how-do-we-use-gsap-)
+- [Sources:](#sources-)
 
 [week 4 everything]
 
@@ -55,6 +55,8 @@ gsap.registerPlugin(DrawSVGPlugin);
 // import { gsap, DrawSVGPlugin } from "../gsap.js"
 ```
 
-# GSAP in my project
+# Sources:
 
-Source: https://greensock.com/gsap/, https://greensock.com/docs/v3/GSAP/CorePlugins/CSSPlugin, https://greensock.com/get-started/
+1. https://greensock.com/gsap/
+2. https://greensock.com/docs/v3/GSAP/CorePlugins/CSSPlugin
+3. https://greensock.com/get-started/

@@ -1,6 +1,6 @@
 ## Home
 
-- [Home](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Home) ❗
+- [Home](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Home) ✔
 
 ## Concept Research
 
@@ -10,20 +10,19 @@
 
 ## Concept
 
-- [Concept](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept) ❗ almost
-- [Concept Visualizations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations) ❗ almost
+- [Concept](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept) ✔
+- [Concept Visualizations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Concept-Visualizations) ✔
 - [Data Structure](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Data-Structure) ❗
 
 ## Technical Research
 
-- [Vite](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Vite) ❗
-- [D3](https://github.com/rvdegroen/Tech-Track-22-23/wiki/D3) ❗
-- [GSAP](https://github.com/rvdegroen/Tech-Track-22-23/wiki/GSAP) ❗ almost
+- [Vite](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Vite) ✔
+- [D3](https://github.com/rvdegroen/Tech-Track-22-23/wiki/D3) ✔
+- [GSAP](https://github.com/rvdegroen/Tech-Track-22-23/wiki/GSAP) ✔
 - [Axios](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Axios) ✔
-- [Css Animations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Css-Animations) ❗
+- [Css Animations](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Css-Animations) ✔
 - [Terminology](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Terminology) ✔
-- [Javascript Notes](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Javascript-Notes)
-- [Working Environment](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Working-Environment)
+- [Javascript Notes](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Javascript-Notes) ✔
 - [Deployment](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Deployment)
 
 ## Guest Lectures
@@ -34,5 +33,5 @@
 
 ## Process
 
-- [Weekly Planning](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Weekly-Planning)
+- [Weekly Planning](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Weekly-Planning) ✔
 - [Feedback & Reflection](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Feedback-&-Reflection) ❗ almost lastly

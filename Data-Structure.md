@@ -35,9 +35,3 @@ This printed every villager in the console, which gave me the conclusion that my
 [week 4]
 
 For this project I only want to fetch the data I need and to do this I need to transform the data.
-
-# Exporting functions ❗
-
-exporting test function as test, but when writing all my code i realized i found it a bit complicated with all the variables and I didn't know if I had to keep them in the main.js file or export those too and if that was possible and so I tried to export all the functions without the variables but that didnt work. I tried to put the variables in the same file as the functions, which also didn't work.
-
-still need to try exporting variables:https://bobbyhadz.com/blog/javascript-export-variable#:~:text=Use%20named%20exports%20to%20export,js'%20.

@@ -1,3 +1,1 @@
-[ add in an introduction: about this projec, who am i? ]
-
-Here is an overview of all the pages and what you can expect to read on it:
+Hello everyone. This is a school project for the minor: Information Design - Tech Track. In this project I created an app that shows similar villagers of ACNH and graphs that displays various information.
