@@ -106,3 +106,7 @@ While I had constantly doubts about my concept and kept making changes, during t
 ## Coding
 
 I actively started to code this week on my project, because I kept having doubts which would just stop me from coding the previous weeks. I knew I had to hurry.
+
+# Week 6
+
+This week I finished my project. There were small things I wasn't able to finish due to my deadline.
