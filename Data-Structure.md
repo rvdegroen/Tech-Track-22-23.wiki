@@ -3,7 +3,7 @@
 - [About data structure](#about-data-structure)
 - [What data am I working with?](#what-data-am-i-working-with-)
 - [Testing my API](#testing-my-api)
-- [Transforming the data ❗](#transforming-the-data--)
+- [Transforming the data](#transforming-the-data--)
 - [Reduce](#reduce)
 - [Filter](#filter)
 
@@ -31,12 +31,9 @@ fetch("https://acnhapi.com/v1a/villagers/")
 
 This printed every villager in the console, which gave me the conclusion that my code was working and I could continue with this project.
 
-# Transforming the data ❗
+# Transforming the data
 
-[something about not being able to use fetch in the global scope, so i need to put it in an async function (because the data could load slow and it could result in an error)]
-[week 4]
-
-For this project I only want to fetch the data I need and to do this I need to transform the data.
+In this section, I'll be talking about how I transformed my fetched data from my API.
 
 # Reduce
 
