@@ -109,4 +109,22 @@ I actively started to code this week on my project, because I kept having doubts
 
 # Week 6
 
-This week I finished my project. There were small things I wasn't able to finish due to my deadline.
+This week I finished my project. There were small things I wasn't able to finish due to my deadline. I mainly focused on finishing my main functionalities.
+
+## Missed classes
+
+During this week (and previous weeks) I missed my last two classes, because I had a deadline and I was in a hurry. I missed these classes, because I didn't wanted to spent 2 hours to travel back and forth, not being able to concentrate at school and then when I get home I'd be exhausted and not work on anything. As it turned out, I needed ALL of my time to finish this project. For this reason I also missed this week's feedback, but that was fine, because I literally had no time left anymore and I didn't wanted doubts to stop me from finishing this project.
+
+## I finished my wiki
+
+The very last thing I did after I was done with coding, was finishing this wiki that you're reading right now. I also wrote my final reflection of this whole project (which you can read in on the page: [feedback & reflection](https://github.com/rvdegroen/Tech-Track-22-23/wiki/Feedback-&-Reflection))
+
+## Finished my project & deployed it
+
+This week I finished coding my project and it's main functionalities. I also deployed my project on [Vercel](https://tech-track-22-23-5v59os43e-rvdegroen.vercel.app/) and [Netlify](https://storied-yeot-db056a.netlify.app/): I got an error on Vercel and thought Netlify would not give me the error, but it did. The error happened when I clicked on a different HTML page within my project. I fixed this issue by making a Vite configuration and followed this tutorial for multi pages: https://vitejs.dev/guide/build.html#multi-page-app.
+
+## What I couldn't finish
+
+I wanted to implement icons in my project that I made in Figma, but didn't have enough time to implement it. These are the icons I made for that purpose:
+
+[[/images/personality.png]]
